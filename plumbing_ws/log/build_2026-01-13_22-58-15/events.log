@@ -1,0 +1,121 @@
+[0.000000] (-) TimerEvent: {}
+[0.000657] (-) JobUnselected: {'identifier': 'base_interface_cpp'}
+[0.000884] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.000990] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.001054] (-) JobUnselected: {'identifier': 'cpp03_action'}
+[0.001518] (-) JobUnselected: {'identifier': 'cpp04_param'}
+[0.001901] (-) JobUnselected: {'identifier': 'metapkg'}
+[0.001987] (cpp05_launch) JobQueued: {'identifier': 'cpp05_launch', 'dependencies': OrderedDict()}
+[0.002046] (cpp05_launch) JobStarted: {'identifier': 'cpp05_launch'}
+[0.014922] (cpp05_launch) JobProgress: {'identifier': 'cpp05_launch', 'progress': 'cmake'}
+[0.015993] (cpp05_launch) JobProgress: {'identifier': 'cpp05_launch', 'progress': 'build'}
+[0.017639] (cpp05_launch) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch', '--', '-j8', '-l8'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 52346 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-7ce50ca2-ca6b-449c-b3be-7261d1cb447a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-58fb771828.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/metapkg:/home/ros2/ROS2/plumbing_ws/install/cpp05_launch:/home/ros2/ROS2/plumbing_ws/install/cpp04_param:/home/ros2/ROS2/plumbing_ws/install/cpp03_action:/home/ros2/ROS2/plumbing_ws/install/cpp02_service:/home/ros2/ROS2/plumbing_ws/install/cpp01_topic:/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch'), ('SSH_CONNECTION', '192.168.152.1 52346 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/metapkg:/home/ros2/ROS2/plumbing_ws/install/cpp05_launch:/home/ros2/ROS2/plumbing_ws/install/cpp04_param:/home/ros2/ROS2/plumbing_ws/install/cpp03_action:/home/ros2/ROS2/plumbing_ws/install/cpp02_service:/home/ros2/ROS2/plumbing_ws/install/cpp01_topic:/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[0.099200] (-) TimerEvent: {}
+[0.115752] (cpp05_launch) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo01_launch.dir/src/demo01_launch.cpp.o\x1b[0m\n'}
+[0.199592] (-) TimerEvent: {}
+[0.300658] (-) TimerEvent: {}
+[0.401267] (-) TimerEvent: {}
+[0.502485] (-) TimerEvent: {}
+[0.603638] (-) TimerEvent: {}
+[0.704502] (-) TimerEvent: {}
+[0.805630] (-) TimerEvent: {}
+[0.906336] (-) TimerEvent: {}
+[1.006956] (-) TimerEvent: {}
+[1.107833] (-) TimerEvent: {}
+[1.208978] (-) TimerEvent: {}
+[1.310539] (-) TimerEvent: {}
+[1.411203] (-) TimerEvent: {}
+[1.512483] (-) TimerEvent: {}
+[1.613729] (-) TimerEvent: {}
+[1.714937] (-) TimerEvent: {}
+[1.816355] (-) TimerEvent: {}
+[1.917135] (-) TimerEvent: {}
+[2.018721] (-) TimerEvent: {}
+[2.119934] (-) TimerEvent: {}
+[2.220657] (-) TimerEvent: {}
+[2.321518] (-) TimerEvent: {}
+[2.422819] (-) TimerEvent: {}
+[2.523416] (-) TimerEvent: {}
+[2.624152] (-) TimerEvent: {}
+[2.724808] (-) TimerEvent: {}
+[2.825618] (-) TimerEvent: {}
+[2.926569] (-) TimerEvent: {}
+[3.027734] (-) TimerEvent: {}
+[3.129003] (-) TimerEvent: {}
+[3.229979] (-) TimerEvent: {}
+[3.330700] (-) TimerEvent: {}
+[3.432017] (-) TimerEvent: {}
+[3.532753] (-) TimerEvent: {}
+[3.633377] (-) TimerEvent: {}
+[3.733958] (-) TimerEvent: {}
+[3.835202] (-) TimerEvent: {}
+[3.936409] (-) TimerEvent: {}
+[4.036985] (-) TimerEvent: {}
+[4.137773] (-) TimerEvent: {}
+[4.239083] (-) TimerEvent: {}
+[4.340234] (-) TimerEvent: {}
+[4.441311] (-) TimerEvent: {}
+[4.542069] (-) TimerEvent: {}
+[4.643250] (-) TimerEvent: {}
+[4.744090] (-) TimerEvent: {}
+[4.844765] (-) TimerEvent: {}
+[4.945544] (-) TimerEvent: {}
+[5.046436] (-) TimerEvent: {}
+[5.147041] (-) TimerEvent: {}
+[5.247782] (-) TimerEvent: {}
+[5.348786] (-) TimerEvent: {}
+[5.449939] (-) TimerEvent: {}
+[5.551072] (-) TimerEvent: {}
+[5.652021] (-) TimerEvent: {}
+[5.752898] (-) TimerEvent: {}
+[5.853791] (-) TimerEvent: {}
+[5.954621] (-) TimerEvent: {}
+[6.055276] (-) TimerEvent: {}
+[6.156219] (-) TimerEvent: {}
+[6.256994] (-) TimerEvent: {}
+[6.357997] (-) TimerEvent: {}
+[6.458608] (-) TimerEvent: {}
+[6.559295] (-) TimerEvent: {}
+[6.660000] (-) TimerEvent: {}
+[6.760592] (-) TimerEvent: {}
+[6.861155] (-) TimerEvent: {}
+[6.962278] (-) TimerEvent: {}
+[7.063409] (-) TimerEvent: {}
+[7.164111] (-) TimerEvent: {}
+[7.265139] (-) TimerEvent: {}
+[7.366332] (-) TimerEvent: {}
+[7.467410] (-) TimerEvent: {}
+[7.568021] (-) TimerEvent: {}
+[7.668634] (-) TimerEvent: {}
+[7.700349] (cpp05_launch) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo01_launch\x1b[0m\n'}
+[7.768921] (-) TimerEvent: {}
+[7.870795] (-) TimerEvent: {}
+[7.874967] (cpp05_launch) StdoutLine: {'line': b'[100%] Built target demo01_launch\n'}
+[7.891968] (cpp05_launch) CommandEnded: {'returncode': 0}
+[7.893422] (cpp05_launch) JobProgress: {'identifier': 'cpp05_launch', 'progress': 'install'}
+[7.907865] (cpp05_launch) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 52346 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-7ce50ca2-ca6b-449c-b3be-7261d1cb447a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-58fb771828.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/metapkg:/home/ros2/ROS2/plumbing_ws/install/cpp05_launch:/home/ros2/ROS2/plumbing_ws/install/cpp04_param:/home/ros2/ROS2/plumbing_ws/install/cpp03_action:/home/ros2/ROS2/plumbing_ws/install/cpp02_service:/home/ros2/ROS2/plumbing_ws/install/cpp01_topic:/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch'), ('SSH_CONNECTION', '192.168.152.1 52346 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/metapkg:/home/ros2/ROS2/plumbing_ws/install/cpp05_launch:/home/ros2/ROS2/plumbing_ws/install/cpp04_param:/home/ros2/ROS2/plumbing_ws/install/cpp03_action:/home/ros2/ROS2/plumbing_ws/install/cpp02_service:/home/ros2/ROS2/plumbing_ws/install/cpp01_topic:/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[7.920804] (cpp05_launch) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.921222] (cpp05_launch) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/lib/cpp05_launch/demo01_launch\n'}
+[7.922424] (cpp05_launch) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp05_launch/lib/cpp05_launch/demo01_launch" to ""\n'}
+[7.922617] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/launch\n'}
+[7.922928] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/launch/demo01_name_launch.py\n'}
+[7.923220] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/launch/demo03_name_launch.yaml\n'}
+[7.923441] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/launch/demo02_name_launch.xml\n'}
+[7.923878] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/ament_index/resource_index/package_run_dependencies/cpp05_launch\n'}
+[7.924046] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/ament_index/resource_index/parent_prefix_path/cpp05_launch\n'}
+[7.924275] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/environment/ament_prefix_path.sh\n'}
+[7.924381] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/environment/ament_prefix_path.dsv\n'}
+[7.924587] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/environment/path.sh\n'}
+[7.924795] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/environment/path.dsv\n'}
+[7.924979] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/local_setup.bash\n'}
+[7.925184] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/local_setup.sh\n'}
+[7.925277] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/local_setup.zsh\n'}
+[7.925358] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/local_setup.dsv\n'}
+[7.925437] (cpp05_launch) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/package.dsv\n'}
+[7.925516] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/ament_index/resource_index/packages/cpp05_launch\n'}
+[7.925664] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/cmake/cpp05_launchConfig.cmake\n'}
+[7.925760] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/cmake/cpp05_launchConfig-version.cmake\n'}
+[7.925849] (cpp05_launch) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/package.xml\n'}
+[7.927785] (cpp05_launch) CommandEnded: {'returncode': 0}
+[7.958107] (cpp05_launch) JobEnded: {'identifier': 'cpp05_launch', 'rc': 0}
+[7.959468] (-) EventReactorShutdown: {}

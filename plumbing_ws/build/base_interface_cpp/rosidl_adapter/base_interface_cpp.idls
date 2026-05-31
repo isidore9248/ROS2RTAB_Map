@@ -1,0 +1,3 @@
+/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/rosidl_adapter/base_interface_cpp:msg/CustomMsg.idl
+/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/rosidl_adapter/base_interface_cpp:srv/CustomSrv.idl
+/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/rosidl_adapter/base_interface_cpp:action/CustomAct.idl

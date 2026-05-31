@@ -1,0 +1,234 @@
+[0.060s] Invoking command in '/home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/slamtoolbox_ws/src/autopatrol_interfaces -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces
+[0.995s] -- The C compiler identification is GNU 11.4.0
+[0.995s] -- The CXX compiler identification is GNU 11.4.0
+[0.995s] -- Detecting C compiler ABI info
+[0.995s] -- Detecting C compiler ABI info - done
+[0.996s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.996s] -- Detecting C compile features
+[0.997s] -- Detecting C compile features - done
+[0.997s] -- Detecting CXX compiler ABI info
+[0.997s] -- Detecting CXX compiler ABI info - done
+[0.997s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.997s] -- Detecting CXX compile features
+[0.998s] -- Detecting CXX compile features - done
+[0.998s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.029s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.238s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.249s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.270s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.392s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.499s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.983s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.319s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.694s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.730s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.734s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.781s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.781s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.781s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.781s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.813s] -- Found PythonExtra: .so  
+[2.866s] -- Added test 'lint_cmake' to check CMake code style
+[2.867s] -- Added test 'xmllint' to check XML markup files
+[2.881s] -- Configuring done
+[2.937s] -- Generating done
+[2.958s] -- Build files have been written to: /home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces
+[2.973s] Invoked command in '/home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/slamtoolbox_ws/src/autopatrol_interfaces -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces
+[2.975s] Invoking command in '/home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces
+[3.040s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.056s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.716s] [  6%] Built target autopatrol_interfaces__cpp
+[3.743s] [  9%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_generator_c.dir/rosidl_generator_c/autopatrol_interfaces/srv/detail/speach_text__functions.c.o[0m
+[3.760s] [  9%] Built target ament_cmake_python_copy_autopatrol_interfaces
+[3.778s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.842s] [ 16%] [32m[1mLinking C shared library libautopatrol_interfaces__rosidl_generator_c.so[0m
+[3.905s] [ 16%] Built target autopatrol_interfaces__rosidl_generator_c
+[3.921s] [ 19%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[4.332s] [ 22%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/autopatrol_interfaces/srv/speach_text__type_support.cpp.o[0m
+[4.553s] [ 25%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/autopatrol_interfaces/srv/detail/dds_fastrtps/speach_text__type_support.cpp.o[0m
+[4.730s] [ 29%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_cpp.so[0m
+[4.786s] [ 29%] Built target autopatrol_interfaces__rosidl_typesupport_cpp
+[4.801s] [ 32%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.173s] [ 35%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.347s] [ 35%] Built target autopatrol_interfaces__rosidl_typesupport_fastrtps_cpp
+[5.364s] [ 38%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/autopatrol_interfaces/srv/detail/speach_text__type_support.cpp.o[0m
+[5.797s] running egg_info
+[5.798s] creating autopatrol_interfaces.egg-info
+[5.798s] writing autopatrol_interfaces.egg-info/PKG-INFO
+[5.798s] writing dependency_links to autopatrol_interfaces.egg-info/dependency_links.txt
+[5.799s] writing top-level names to autopatrol_interfaces.egg-info/top_level.txt
+[5.799s] writing manifest file 'autopatrol_interfaces.egg-info/SOURCES.txt'
+[5.802s] reading manifest file 'autopatrol_interfaces.egg-info/SOURCES.txt'
+[5.803s] writing manifest file 'autopatrol_interfaces.egg-info/SOURCES.txt'
+[5.856s] [ 38%] Built target ament_cmake_python_build_autopatrol_interfaces_egg
+[5.874s] [ 41%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.895s] [ 45%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[6.032s] [ 45%] Built target autopatrol_interfaces__rosidl_typesupport_introspection_cpp
+[6.047s] [ 48%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.363s] [ 51%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/autopatrol_interfaces/srv/detail/speach_text__type_support_c.cpp.o[0m
+[6.552s] [ 54%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/autopatrol_interfaces/srv/detail/speach_text__type_support.c.o[0m
+[6.618s] [ 58%] [32m[1mLinking C shared library libautopatrol_interfaces__rosidl_typesupport_introspection_c.so[0m
+[6.666s] [ 58%] Built target autopatrol_interfaces__rosidl_typesupport_introspection_c
+[6.685s] [ 61%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.914s] [ 64%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[7.116s] [ 64%] Built target autopatrol_interfaces__rosidl_typesupport_fastrtps_c
+[7.257s] [ 67%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/autopatrol_interfaces/srv/speach_text__type_support.cpp.o[0m
+[7.310s] [ 70%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_c.so[0m
+[7.373s] [ 70%] Built target autopatrol_interfaces__rosidl_typesupport_c
+[7.412s] [ 70%] Built target autopatrol_interfaces
+[7.444s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[8.318s] [ 74%] Built target autopatrol_interfaces__py
+[8.353s] [ 77%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_generator_py.dir/rosidl_generator_py/autopatrol_interfaces/srv/_speach_text_s.c.o[0m
+[8.581s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/autopatrol_interfaces/libautopatrol_interfaces__rosidl_generator_py.so[0m
+[8.647s] [ 80%] Built target autopatrol_interfaces__rosidl_generator_py
+[8.679s] [ 83%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[8.679s] [ 87%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[8.841s] [ 90%] [32m[1mLinking C shared library rosidl_generator_py/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[8.845s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[8.899s] [ 93%] Built target autopatrol_interfaces__rosidl_typesupport_introspection_c__pyext
+[8.899s] [ 93%] Built target autopatrol_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[8.935s] [ 96%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[9.097s] [100%] [32m[1mLinking C shared library rosidl_generator_py/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.151s] [100%] Built target autopatrol_interfaces__rosidl_typesupport_c__pyext
+[9.171s] Invoked command in '/home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces
+[9.174s] Invoking command in '/home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces
+[9.185s] -- Install configuration: ""
+[9.185s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/ament_index/resource_index/rosidl_interfaces/autopatrol_interfaces
+[9.186s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces
+[9.186s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv
+[9.186s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/speach_text.h
+[9.186s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail
+[9.187s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__struct.h
+[9.187s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__functions.h
+[9.187s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__functions.c
+[9.187s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__type_support.h
+[9.188s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg
+[9.188s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_generator_c__visibility_control.h
+[9.188s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/library_path.sh
+[9.189s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/library_path.dsv
+[9.189s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_generator_c.so
+[9.190s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_generator_c.so" to ""
+[9.190s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces
+[9.191s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv
+[9.191s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail
+[9.191s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_fastrtps_c.h
+[9.191s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg
+[9.191s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[9.191s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_fastrtps_c.so
+[9.192s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[9.192s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces
+[9.192s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv
+[9.192s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail
+[9.192s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__type_support.c
+[9.193s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_introspection_c.h
+[9.193s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg
+[9.193s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[9.193s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_introspection_c.so
+[9.194s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[9.194s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_c.so
+[9.195s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_c.so" to ""
+[9.195s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces
+[9.195s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv
+[9.196s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail
+[9.196s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__type_support.hpp
+[9.196s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__traits.hpp
+[9.196s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__builder.hpp
+[9.197s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__struct.hpp
+[9.197s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/speach_text.hpp
+[9.197s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg
+[9.197s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[9.198s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces
+[9.198s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv
+[9.198s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail
+[9.199s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/dds_fastrtps
+[9.199s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_fastrtps_cpp.hpp
+[9.199s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg
+[9.199s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[9.200s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[9.201s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.201s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces
+[9.201s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv
+[9.201s] -- Up-to-date: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail
+[9.201s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_introspection_cpp.hpp
+[9.202s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__type_support.cpp
+[9.202s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_introspection_cpp.so
+[9.202s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[9.203s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_cpp.so
+[9.203s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_cpp.so" to ""
+[9.204s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/pythonpath.sh
+[9.204s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/pythonpath.dsv
+[9.204s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info
+[9.205s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[9.205s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[9.205s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[9.205s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[9.206s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces
+[9.206s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.206s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[9.206s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.207s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.207s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv
+[9.207s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/_speach_text.py
+[9.208s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/__init__.py
+[9.208s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/_speach_text_s.c
+[9.208s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/libautopatrol_interfaces__rosidl_generator_py.so
+[9.208s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/__init__.py
+[9.209s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[9.209s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_c.c
+[9.270s] Listing '/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces'...
+[9.270s] Compiling '/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/__init__.py'...
+[9.270s] Listing '/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv'...
+[9.270s] Compiling '/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/__init__.py'...
+[9.270s] Compiling '/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/_speach_text.py'...
+[9.278s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.279s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.279s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.280s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.281s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.282s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.282s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_generator_py.so
+[9.282s] -- Set runtime path of "/home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_generator_py.so" to ""
+[9.282s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/srv/SpeachText.idl
+[9.283s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/srv/SpeachText.srv
+[9.283s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/srv/SpeachText_Request.msg
+[9.283s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/srv/SpeachText_Response.msg
+[9.284s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/ament_index/resource_index/package_run_dependencies/autopatrol_interfaces
+[9.284s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/ament_index/resource_index/parent_prefix_path/autopatrol_interfaces
+[9.285s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/ament_prefix_path.sh
+[9.285s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/ament_prefix_path.dsv
+[9.285s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/path.sh
+[9.285s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/path.dsv
+[9.285s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/local_setup.bash
+[9.286s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/local_setup.sh
+[9.286s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/local_setup.zsh
+[9.286s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/local_setup.dsv
+[9.287s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.dsv
+[9.287s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/ament_index/resource_index/packages/autopatrol_interfaces
+[9.288s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_cExport.cmake
+[9.288s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_cExport-noconfig.cmake
+[9.288s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[9.289s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[9.289s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[9.289s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[9.290s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_cExport.cmake
+[9.290s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[9.290s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_cppExport.cmake
+[9.291s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.291s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[9.292s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[9.292s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[9.292s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_cppExport.cmake
+[9.293s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[9.293s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_pyExport.cmake
+[9.293s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[9.294s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/rosidl_cmake-extras.cmake
+[9.294s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.294s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[9.295s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[9.295s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.295s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.296s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.296s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfacesConfig.cmake
+[9.296s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfacesConfig-version.cmake
+[9.296s] -- Installing: /home/ros2/ROS2/slamtoolbox_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.xml
+[9.302s] Invoked command in '/home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces

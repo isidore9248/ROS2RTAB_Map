@@ -1,0 +1,75 @@
+[0.027s] Invoking command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/RTABmapsim_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description
+[0.321s] -- The C compiler identification is GNU 11.4.0
+[0.594s] -- The CXX compiler identification is GNU 11.4.0
+[0.615s] -- Detecting C compiler ABI info
+[0.778s] -- Detecting C compiler ABI info - done
+[0.793s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.794s] -- Detecting C compile features
+[0.795s] -- Detecting C compile features - done
+[0.802s] -- Detecting CXX compiler ABI info
+[1.006s] -- Detecting CXX compiler ABI info - done
+[1.015s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.016s] -- Detecting CXX compile features
+[1.016s] -- Detecting CXX compile features - done
+[1.032s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.318s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.540s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.741s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.743s] -- Added test 'lint_cmake' to check CMake code style
+[1.745s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.750s] -- Added test 'xmllint' to check XML markup files
+[1.754s] -- Configuring done
+[1.759s] -- Generating done
+[1.763s] -- Build files have been written to: /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description
+[1.774s] Invoked command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/RTABmapsim_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description
+[1.777s] Invoking command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description
+[1.842s] Invoked command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description
+[1.860s] Invoking command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description
+[1.871s] -- Install configuration: ""
+[1.872s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/launch
+[1.872s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/launch/gazebo_sim.launch.py
+[1.872s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf
+[1.872s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot
+[1.872s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor
+[1.873s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/camera.urdf.xacro
+[1.873s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/laser.urdf.xacro
+[1.873s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/imu.urdf.xacro
+[1.873s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator
+[1.873s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/wheel.urdf.xacro
+[1.874s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/caster.urdf.xacro
+[1.874s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/common_inertia.xacro
+[1.874s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.ros2_control.xacro
+[1.874s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins
+[1.874s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins/gazebo_sensor_plugin.xacro
+[1.875s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins/gazebo_control_plugin.xacro
+[1.875s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.urdf.xacro
+[1.875s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/base.urdf.xacro
+[1.876s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/config
+[1.877s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/config/rviz
+[1.877s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/config/rviz/dispaly_model.rviz
+[1.878s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/config/fishbot_ros2_controller.yaml
+[1.878s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world
+[1.878s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world/orbslam3room
+[1.878s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world/orbslam3room/model.config
+[1.878s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world/orbslam3room/model.sdf
+[1.879s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world/room
+[1.879s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world/room/model.config
+[1.879s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world/room/model.sdf
+[1.880s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world/custom_room.world
+[1.880s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/world/orbslam_room.world
+[1.881s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[1.881s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[1.882s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[1.882s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[1.882s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+[1.882s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[1.883s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+[1.883s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+[1.883s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[1.883s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[1.884s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/package.dsv
+[1.884s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[1.884s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[1.885s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[1.885s] -- Installing: /home/ros2/ROS2/RTABmapsim_ws/install/fishbot_description/share/fishbot_description/package.xml
+[1.890s] Invoked command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description

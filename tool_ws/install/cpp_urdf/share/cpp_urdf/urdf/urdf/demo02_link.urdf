@@ -1,0 +1,20 @@
+<robot name="demo02_link">
+    <link name="link_name">
+        <visual>
+            <geometry>
+                <!-- <box size="0.0 0.0 0.0"/> -->
+                <!-- 球状 -->
+                <sphere radius="0.5"/>
+                <!-- 圆柱体 -->
+                <!-- <cylinder radius="0.5" length="1.0"/> -->
+            </geometry>
+            <!-- 平移 旋转 -->
+            <!-- <origin xyz="0.5 1.0 -2.0" rpy="0.2 0.0 0.0"/> -->
+
+            <!-- 颜色 -->
+            <material name="link_name_material">
+                <color rgba="1.0 0.0 0.0 1.0"/>
+            </material>
+        </visual>
+    </link>    
+</robot>

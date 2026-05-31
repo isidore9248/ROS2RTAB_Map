@@ -1,0 +1,71 @@
+[0.018s] Invoking command in '/home/ros2/ROS2/sim_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/sim_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/sim_ws/install/fishbot_description
+[0.150s] -- The C compiler identification is GNU 11.4.0
+[0.271s] -- The CXX compiler identification is GNU 11.4.0
+[0.284s] -- Detecting C compiler ABI info
+[0.400s] -- Detecting C compiler ABI info - done
+[0.414s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.414s] -- Detecting C compile features
+[0.415s] -- Detecting C compile features - done
+[0.420s] -- Detecting CXX compiler ABI info
+[0.537s] -- Detecting CXX compiler ABI info - done
+[0.550s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.550s] -- Detecting CXX compile features
+[0.551s] -- Detecting CXX compile features - done
+[0.558s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.761s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.885s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.988s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.989s] -- Added test 'lint_cmake' to check CMake code style
+[0.991s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.994s] -- Added test 'xmllint' to check XML markup files
+[0.996s] -- Configuring done
+[1.002s] -- Generating done
+[1.006s] -- Build files have been written to: /home/ros2/ROS2/sim_ws/build/fishbot_description
+[1.014s] Invoked command in '/home/ros2/ROS2/sim_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/sim_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/sim_ws/install/fishbot_description
+[1.018s] Invoking command in '/home/ros2/ROS2/sim_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/sim_ws/build/fishbot_description -- -j8 -l8
+[1.075s] Invoked command in '/home/ros2/ROS2/sim_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/sim_ws/build/fishbot_description -- -j8 -l8
+[1.092s] Invoking command in '/home/ros2/ROS2/sim_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/sim_ws/build/fishbot_description
+[1.102s] -- Install configuration: ""
+[1.102s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/launch
+[1.103s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/launch/gazebo_sim.launch.py
+[1.103s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf
+[1.103s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot
+[1.104s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor
+[1.104s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/camera.urdf.xacro
+[1.104s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/laser.urdf.xacro
+[1.104s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/imu.urdf.xacro
+[1.105s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator
+[1.105s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/wheel.urdf.xacro
+[1.105s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/caster.urdf.xacro
+[1.106s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/common_inertia.xacro
+[1.106s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.ros2_control.xacro
+[1.106s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins
+[1.106s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins/gazebo_sensor_plugin.xacro
+[1.107s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins/gazebo_control_plugin.xacro
+[1.107s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.urdf.xacro
+[1.107s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/base.urdf.xacro
+[1.108s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/config
+[1.108s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/config/rviz
+[1.108s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/config/rviz/dispaly_model.rviz
+[1.108s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/config/fishbot_ros2_controller.yaml
+[1.108s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/world
+[1.109s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/world/room
+[1.109s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/world/room/model.config
+[1.109s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/world/room/model.sdf
+[1.109s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/world/custom_room.world
+[1.109s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[1.110s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[1.110s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[1.110s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[1.111s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+[1.111s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[1.111s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+[1.112s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+[1.112s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[1.112s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[1.112s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/package.dsv
+[1.113s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[1.113s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[1.114s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[1.114s] -- Installing: /home/ros2/ROS2/sim_ws/install/fishbot_description/share/fishbot_description/package.xml
+[1.117s] Invoked command in '/home/ros2/ROS2/sim_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/sim_ws/build/fishbot_description

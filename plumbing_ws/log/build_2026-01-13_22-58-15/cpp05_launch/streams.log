@@ -1,0 +1,29 @@
+[0.020s] Invoking command in '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/plumbing_ws/build/cpp05_launch -- -j8 -l8
+[0.113s] [ 50%] [32mBuilding CXX object CMakeFiles/demo01_launch.dir/src/demo01_launch.cpp.o[0m
+[7.698s] [100%] [32m[1mLinking CXX executable demo01_launch[0m
+[7.872s] [100%] Built target demo01_launch
+[7.890s] Invoked command in '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/plumbing_ws/build/cpp05_launch -- -j8 -l8
+[7.906s] Invoking command in '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/plumbing_ws/build/cpp05_launch
+[7.918s] -- Install configuration: ""
+[7.918s] -- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/lib/cpp05_launch/demo01_launch
+[7.920s] -- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp05_launch/lib/cpp05_launch/demo01_launch" to ""
+[7.920s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/launch
+[7.920s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/launch/demo01_name_launch.py
+[7.921s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/launch/demo03_name_launch.yaml
+[7.921s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/launch/demo02_name_launch.xml
+[7.921s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/ament_index/resource_index/package_run_dependencies/cpp05_launch
+[7.921s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/ament_index/resource_index/parent_prefix_path/cpp05_launch
+[7.922s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/environment/ament_prefix_path.sh
+[7.922s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/environment/ament_prefix_path.dsv
+[7.922s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/environment/path.sh
+[7.922s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/environment/path.dsv
+[7.922s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/local_setup.bash
+[7.922s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/local_setup.sh
+[7.923s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/local_setup.zsh
+[7.923s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/local_setup.dsv
+[7.923s] -- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/package.dsv
+[7.923s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/ament_index/resource_index/packages/cpp05_launch
+[7.923s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/cmake/cpp05_launchConfig.cmake
+[7.923s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/cmake/cpp05_launchConfig-version.cmake
+[7.923s] -- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/cpp05_launch/share/cpp05_launch/package.xml
+[7.925s] Invoked command in '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/plumbing_ws/build/cpp05_launch

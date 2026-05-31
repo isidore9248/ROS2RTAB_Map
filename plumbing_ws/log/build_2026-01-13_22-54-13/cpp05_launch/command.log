@@ -1,0 +1,4 @@
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/plumbing_ws/build/cpp05_launch -- -j8 -l8
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/plumbing_ws/build/cpp05_launch -- -j8 -l8
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/plumbing_ws/build/cpp05_launch
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/cpp05_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/plumbing_ws/build/cpp05_launch

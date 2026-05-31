@@ -1,0 +1,66 @@
+[0.000000] (-) TimerEvent: {}
+[0.000581] (-) JobUnselected: {'identifier': 'base_interface_cpp'}
+[0.000657] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.000725] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.000780] (-) JobUnselected: {'identifier': 'cpp03_action'}
+[0.000832] (-) JobUnselected: {'identifier': 'cpp04_param'}
+[0.000904] (metapkg) JobQueued: {'identifier': 'metapkg', 'dependencies': OrderedDict()}
+[0.001384] (metapkg) JobStarted: {'identifier': 'metapkg'}
+[0.022093] (metapkg) JobProgress: {'identifier': 'metapkg', 'progress': 'cmake'}
+[0.023652] (metapkg) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/ROS2/plumbing_ws/src/metapkg', '-DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/metapkg'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/metapkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 52346 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-7ce50ca2-ca6b-449c-b3be-7261d1cb447a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-58fb771828.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/metapkg'), ('SSH_CONNECTION', '192.168.152.1 52346 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1')]), 'shell': False}
+[0.100354] (-) TimerEvent: {}
+[0.184438] (metapkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.200624] (-) TimerEvent: {}
+[0.301895] (-) TimerEvent: {}
+[0.315021] (metapkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.334629] (metapkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.402469] (-) TimerEvent: {}
+[0.447098] (metapkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.461323] (metapkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.462176] (metapkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.463593] (metapkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.470023] (metapkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.503415] (-) TimerEvent: {}
+[0.590021] (metapkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.604431] (-) TimerEvent: {}
+[0.604794] (metapkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.605439] (metapkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.606147] (metapkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.621096] (metapkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.705301] (-) TimerEvent: {}
+[0.806511] (-) TimerEvent: {}
+[0.837123] (metapkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.906901] (-) TimerEvent: {}
+[0.996202] (metapkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.007606] (-) TimerEvent: {}
+[1.067538] (metapkg) StderrLine: {'line': b"Error parsing '/home/ros2/ROS2/plumbing_ws/src/metapkg/package.xml':\n"}
+[1.108419] (-) TimerEvent: {}
+[1.132242] (metapkg) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.132716] (metapkg) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>\n'}
+[1.132839] (metapkg) StderrLine: {'line': b'    main()\n'}
+[1.132944] (metapkg) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main\n'}
+[1.133132] (metapkg) StderrLine: {'line': b'    raise e\n'}
+[1.133240] (metapkg) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main\n'}
+[1.133341] (metapkg) StderrLine: {'line': b'    package = parse_package_string(\n'}
+[1.133541] (metapkg) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 786, in parse_package_string\n'}
+[1.133772] (metapkg) StderrLine: {'line': b"    raise InvalidPackage('Error(s):%s' % (''.join(['\\n- %s' % e for e in errors])), filename)\n"}
+[1.133924] (metapkg) StderrLine: {'line': b"catkin_pkg.package.InvalidPackage: Error(s) in package '/home/ros2/ROS2/plumbing_ws/src/metapkg/package.xml':\n"}
+[1.134035] (metapkg) StderrLine: {'line': b'Error(s):\n'}
+[1.134119] (metapkg) StderrLine: {'line': b'- The manifest of package "metapkg" (with format version 3) must not contain the following tags: execute_depend\n'}
+[1.156258] (metapkg) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[1.156599] (metapkg) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[1.156699] (metapkg) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[1.156783] (metapkg) StderrLine: {'line': b'  /home/ros2/ROS2/plumbing_ws/src/metapkg/package.xml\n'}
+[1.156864] (metapkg) StderrLine: {'line': b'  /home/ros2/ROS2/plumbing_ws/build/metapkg/ament_cmake_core/package.cmake)\n'}
+[1.156943] (metapkg) StderrLine: {'line': b'  returned error code 1\n'}
+[1.157022] (metapkg) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.157101] (metapkg) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[1.157181] (metapkg) StderrLine: {'line': b'  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)\n'}
+[1.157261] (metapkg) StderrLine: {'line': b'  CMakeLists.txt:23 (ament_lint_auto_find_test_dependencies)\n'}
+[1.157363] (metapkg) StderrLine: {'line': b'\n'}
+[1.157466] (metapkg) StderrLine: {'line': b'\x1b[0m\n'}
+[1.157578] (metapkg) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.157696] (metapkg) StdoutLine: {'line': b'See also "/home/ros2/ROS2/plumbing_ws/build/metapkg/CMakeFiles/CMakeOutput.log".\n'}
+[1.163809] (metapkg) CommandEnded: {'returncode': 1}
+[1.164906] (metapkg) JobEnded: {'identifier': 'metapkg', 'rc': 1}
+[1.176241] (-) EventReactorShutdown: {}

@@ -1,0 +1,6 @@
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/cpp04_param': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/plumbing_ws/src/cpp04_param -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/cpp04_param
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/cpp04_param' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/plumbing_ws/src/cpp04_param -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/cpp04_param
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/cpp04_param': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/plumbing_ws/build/cpp04_param -- -j8 -l8
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/cpp04_param' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/plumbing_ws/build/cpp04_param -- -j8 -l8
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/cpp04_param': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/plumbing_ws/build/cpp04_param
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/cpp04_param' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/plumbing_ws/build/cpp04_param

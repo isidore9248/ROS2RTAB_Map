@@ -1,0 +1,6 @@
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/plumbing_ws/src/base_interface_cpp -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/plumbing_ws/src/base_interface_cpp -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/plumbing_ws/build/base_interface_cpp -- -j8 -l8
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/plumbing_ws/build/base_interface_cpp -- -j8 -l8
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/plumbing_ws/build/base_interface_cpp
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/plumbing_ws/build/base_interface_cpp

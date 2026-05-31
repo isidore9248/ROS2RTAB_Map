@@ -1,0 +1,44 @@
+[0.023s] Invoking command in '/home/ros2/ROS2/plumbing_ws/build/metapkg': /usr/bin/cmake /home/ros2/ROS2/plumbing_ws/src/metapkg -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/metapkg
+[0.183s] -- The C compiler identification is GNU 11.4.0
+[0.314s] -- The CXX compiler identification is GNU 11.4.0
+[0.333s] -- Detecting C compiler ABI info
+[0.446s] -- Detecting C compiler ABI info - done
+[0.460s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.461s] -- Detecting C compile features
+[0.462s] -- Detecting C compile features - done
+[0.469s] -- Detecting CXX compiler ABI info
+[0.589s] -- Detecting CXX compiler ABI info - done
+[0.604s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.604s] -- Detecting CXX compile features
+[0.605s] -- Detecting CXX compile features - done
+[0.620s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.836s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.995s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.066s] Error parsing '/home/ros2/ROS2/plumbing_ws/src/metapkg/package.xml':
+[1.131s] Traceback (most recent call last):
+[1.131s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[1.131s]     main()
+[1.132s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[1.132s]     raise e
+[1.132s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[1.132s]     package = parse_package_string(
+[1.132s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 786, in parse_package_string
+[1.132s]     raise InvalidPackage('Error(s):%s' % (''.join(['\n- %s' % e for e in errors])), filename)
+[1.133s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/ros2/ROS2/plumbing_ws/src/metapkg/package.xml':
+[1.133s] Error(s):
+[1.133s] - The manifest of package "metapkg" (with format version 3) must not contain the following tags: execute_depend
+[1.155s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[1.155s]   execute_process(/usr/bin/python3
+[1.155s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[1.155s]   /home/ros2/ROS2/plumbing_ws/src/metapkg/package.xml
+[1.155s]   /home/ros2/ROS2/plumbing_ws/build/metapkg/ament_cmake_core/package.cmake)
+[1.156s]   returned error code 1
+[1.156s] Call Stack (most recent call first):
+[1.156s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[1.156s]   /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[1.156s]   CMakeLists.txt:23 (ament_lint_auto_find_test_dependencies)
+[1.156s] 
+[1.156s] [0m
+[1.156s] -- Configuring incomplete, errors occurred!
+[1.156s] See also "/home/ros2/ROS2/plumbing_ws/build/metapkg/CMakeFiles/CMakeOutput.log".
+[1.163s] Invoked command in '/home/ros2/ROS2/plumbing_ws/build/metapkg' returned '1': /usr/bin/cmake /home/ros2/ROS2/plumbing_ws/src/metapkg -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/metapkg

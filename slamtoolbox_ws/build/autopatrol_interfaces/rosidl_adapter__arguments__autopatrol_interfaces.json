@@ -1,0 +1,6 @@
+{
+  "package_name": "autopatrol_interfaces",
+  "non_idl_tuples": [
+    "/home/ros2/ROS2/slamtoolbox_ws/src/autopatrol_interfaces:srv/SpeachText.srv"
+  ]
+}

@@ -1,0 +1,179 @@
+[0.026s] Invoking command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync': AMENT_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:/home/ros2/ROS2/RTABmap_ws/install/rtabmap:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib:${LD_LIBRARY_PATH} PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/bin:${PATH} PKG_CONFIG_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/pkgconfig PYTHONPATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ros2/ROS2/RTABmap_ws/src/rtabmap_ros/rtabmap_sync -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync
+[0.137s] -- The C compiler identification is GNU 11.4.0
+[0.242s] -- The CXX compiler identification is GNU 11.4.0
+[0.256s] -- Detecting C compiler ABI info
+[0.373s] -- Detecting C compiler ABI info - done
+[0.387s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.388s] -- Detecting C compile features
+[0.388s] -- Detecting C compile features - done
+[0.393s] -- Detecting CXX compiler ABI info
+[0.547s] -- Detecting CXX compiler ABI info - done
+[0.567s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.568s] -- Detecting CXX compile features
+[0.569s] -- Detecting CXX compile features - done
+[0.574s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.852s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.970s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.109s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.119s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.137s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.158s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.188s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.279s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[1.384s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.389s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.556s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.612s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.704s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.726s] -- Looking for pthread.h
+[1.869s] -- Looking for pthread.h - found
+[1.870s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.998s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.000s] -- Found Threads: TRUE  
+[2.168s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.216s] -- Found rclcpp_components: 16.0.16 (/opt/ros/humble/share/rclcpp_components/cmake)
+[2.258s] -- Found rtabmap_conversions: 0.22.1 (/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/share/rtabmap_conversions/cmake)
+[2.397s] -- Checking for module 'eigen3'
+[2.421s] --   Found eigen3, version 3.4.0
+[2.485s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[2.485s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.560s] -- Checking for module 'flann'
+[2.587s] --   Found flann, version 1.9.1
+[2.676s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[2.677s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[4.477s] -- Checking for module 'libusb-1.0'
+[4.504s] --   Found libusb-1.0, version 1.0.25
+[4.567s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[4.569s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.671s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[4.974s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[4.987s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.999s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[5.315s] -- Found Qhull version 8.0.2
+[5.583s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[5.887s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[5.890s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[5.893s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[5.894s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[5.897s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[5.899s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[5.900s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[5.901s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[5.903s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[5.906s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[5.908s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[5.910s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[5.913s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[5.916s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[5.918s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[5.920s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[5.923s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[5.925s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[5.928s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[5.930s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[5.932s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[5.933s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[5.934s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[5.936s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[5.938s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[6.139s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[6.139s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[6.145s] [33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package):
+[6.146s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[6.146s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[6.146s]   command to set the policy and suppress this warning.
+[6.146s] 
+[6.146s]   CMake variable PCL_ROOT is set to:
+[6.146s] 
+[6.146s]     /usr
+[6.146s] 
+[6.146s]   For compatibility, CMake is ignoring the variable.
+[6.146s] Call Stack (most recent call first):
+[6.146s]   /home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/rtabmap-0.23/RTABMapConfig.cmake:7 (find_dependency)
+[6.147s]   /home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/share/rtabmap_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[6.147s]   /home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/share/rtabmap_conversions/cmake/rtabmap_conversionsConfig.cmake:41 (include)
+[6.147s]   CMakeLists.txt:24 (find_package)
+[6.147s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[6.147s] [0m
+[6.190s] -- Found diagnostic_updater: 4.0.6 (/opt/ros/humble/share/diagnostic_updater/cmake)
+[6.257s] -- RTABMAP_SYNC_MULTI_RGBD = OFF
+[6.257s] -- RTABMAP_SYNC_USER_DATA  = OFF
+[6.421s] -- Configuring done
+[6.843s] -- Generating done
+[6.959s] -- Build files have been written to: /home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync
+[6.992s] Invoked command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync' returned '0': AMENT_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:/home/ros2/ROS2/RTABmap_ws/install/rtabmap:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib:${LD_LIBRARY_PATH} PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/bin:${PATH} PKG_CONFIG_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/pkgconfig PYTHONPATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ros2/ROS2/RTABmap_ws/src/rtabmap_ros/rtabmap_sync -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync
+[6.995s] Invoking command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync': AMENT_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:/home/ros2/ROS2/RTABmap_ws/install/rtabmap:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib:${LD_LIBRARY_PATH} PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/bin:${PATH} PKG_CONFIG_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/pkgconfig PYTHONPATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync
+[7.093s] [  4%] [32mBuilding CXX object CMakeFiles/rtabmap_sync_plugins.dir/src/nodelets/rgbdx_sync.cpp.o[0m
+[7.093s] [  8%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/CommonDataSubscriber.cpp.o[0m
+[75.027s] [ 13%] [32mBuilding CXX object CMakeFiles/rtabmap_sync_plugins.dir/src/nodelets/rgbd_sync.cpp.o[0m
+[112.800s] [ 17%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/impl/CommonDataSubscriberDepth.cpp.o[0m
+[118.540s] [ 21%] [32mBuilding CXX object CMakeFiles/rtabmap_sync_plugins.dir/src/nodelets/stereo_sync.cpp.o[0m
+[158.638s] [ 26%] [32mBuilding CXX object CMakeFiles/rtabmap_sync_plugins.dir/src/nodelets/rgb_sync.cpp.o[0m
+[201.322s] [ 30%] [32m[1mLinking CXX shared library librtabmap_sync_plugins.so[0m
+[205.153s] [ 30%] Built target rtabmap_sync_plugins
+[205.168s] [ 34%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/impl/CommonDataSubscriberStereo.cpp.o[0m
+[241.657s] [ 39%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/impl/CommonDataSubscriberRGB.cpp.o[0m
+[265.175s] [ 43%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/impl/CommonDataSubscriberRGBD.cpp.o[0m
+[362.334s] [ 47%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/impl/CommonDataSubscriberRGBDX.cpp.o[0m
+[367.031s] [ 52%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/impl/CommonDataSubscriberScan.cpp.o[0m
+[458.665s] [ 56%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/impl/CommonDataSubscriberOdom.cpp.o[0m
+[462.502s] [ 60%] [32mBuilding CXX object CMakeFiles/rtabmap_sync.dir/src/impl/CommonDataSubscriberSensorData.cpp.o[0m
+[501.183s] [ 65%] [32mBuilding CXX object CMakeFiles/rtabmap_rgbd_sync.dir/src/RGBDSyncNode.cpp.o[0m
+[516.779s] [ 69%] [32m[1mLinking CXX executable rgbd_sync[0m
+[517.461s] [ 73%] [32m[1mLinking CXX shared library librtabmap_sync.so[0m
+[519.950s] [ 73%] Built target rtabmap_rgbd_sync
+[519.995s] [ 78%] [32mBuilding CXX object CMakeFiles/rtabmap_rgbdx_sync.dir/src/RGBDXSyncNode.cpp.o[0m
+[525.459s] [ 78%] Built target rtabmap_sync
+[525.502s] [ 82%] [32mBuilding CXX object CMakeFiles/rtabmap_stereo_sync.dir/src/StereoSyncNode.cpp.o[0m
+[536.368s] [ 86%] [32m[1mLinking CXX executable rgbdx_sync[0m
+[539.327s] [ 86%] Built target rtabmap_rgbdx_sync
+[539.367s] [ 91%] [32mBuilding CXX object CMakeFiles/rtabmap_rgb_sync.dir/src/RGBSyncNode.cpp.o[0m
+[540.818s] [ 95%] [32m[1mLinking CXX executable stereo_sync[0m
+[543.675s] [ 95%] Built target rtabmap_stereo_sync
+[552.322s] [100%] [32m[1mLinking CXX executable rgb_sync[0m
+[554.114s] [100%] Built target rtabmap_rgb_sync
+[554.237s] Invoked command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync' returned '0': AMENT_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:/home/ros2/ROS2/RTABmap_ws/install/rtabmap:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib:${LD_LIBRARY_PATH} PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/bin:${PATH} PKG_CONFIG_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/pkgconfig PYTHONPATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync
+[554.242s] Invoking command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync': AMENT_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:/home/ros2/ROS2/RTABmap_ws/install/rtabmap:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib:${LD_LIBRARY_PATH} PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/bin:${PATH} PKG_CONFIG_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/pkgconfig PYTHONPATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync
+[554.253s] -- Install configuration: "Release"
+[554.254s] -- Execute custom install script
+[554.256s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/environment/library_path.sh
+[554.269s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/environment/library_path.dsv
+[554.286s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/lib/rtabmap_sync/rgbd_sync
+[554.299s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/lib/rtabmap_sync/rgbdx_sync
+[554.312s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/lib/rtabmap_sync/stereo_sync
+[554.324s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/lib/rtabmap_sync/rgb_sync
+[554.337s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/ament_index/resource_index/package_run_dependencies/rtabmap_sync
+[554.353s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/ament_index/resource_index/parent_prefix_path/rtabmap_sync
+[554.367s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/environment/ament_prefix_path.sh
+[554.381s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/environment/ament_prefix_path.dsv
+[554.396s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/environment/path.sh
+[554.409s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/environment/path.dsv
+[554.421s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/local_setup.bash
+[554.433s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/local_setup.sh
+[554.445s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/local_setup.zsh
+[554.457s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/local_setup.dsv
+[554.469s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/package.dsv
+[554.484s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/ament_index/resource_index/packages/rtabmap_sync
+[554.499s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/ament_index/resource_index/rclcpp_components/rtabmap_sync
+[554.512s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/extra_configs.cmake
+[554.523s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/ament_cmake_export_dependencies-extras.cmake
+[554.535s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/ament_cmake_export_include_directories-extras.cmake
+[554.547s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/ament_cmake_export_targets-extras.cmake
+[554.559s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/ament_cmake_export_libraries-extras.cmake
+[554.571s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/rtabmap_syncConfig.cmake
+[554.586s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/rtabmap_syncConfig-version.cmake
+[554.599s] -- Symlinking: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/package.xml
+[554.612s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/lib/librtabmap_sync.so
+[554.675s] -- Set runtime path of "/home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/lib/librtabmap_sync.so" to ""
+[554.675s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/lib/librtabmap_sync_plugins.so
+[554.687s] -- Set runtime path of "/home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/lib/librtabmap_sync_plugins.so" to ""
+[554.687s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/include
+[554.687s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/include/rtabmap_sync
+[554.688s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriber.h
+[554.688s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/include/rtabmap_sync/GetTopicName.h
+[554.688s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/include/rtabmap_sync/visibility.h
+[554.688s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/include/rtabmap_sync/SyncDiagnostic.h
+[554.688s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/include/rtabmap_sync/CommonDataSubscriberDefines.h
+[554.689s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/rtabmap_syncExport.cmake
+[554.691s] -- Installing: /home/ros2/ROS2/RTABmap_ws/install/rtabmap_sync/share/rtabmap_sync/cmake/rtabmap_syncExport-release.cmake
+[554.696s] Invoked command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync' returned '0': AMENT_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs:/home/ros2/ROS2/RTABmap_ws/install/rtabmap:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_conversions/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/lib:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib:${LD_LIBRARY_PATH} PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/bin:${PATH} PKG_CONFIG_PATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/ros2/ROS2/RTABmap_ws/install/rtabmap/lib/pkgconfig PYTHONPATH=/home/ros2/ROS2/RTABmap_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync

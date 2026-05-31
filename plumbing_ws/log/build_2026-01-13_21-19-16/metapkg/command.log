@@ -1,0 +1,2 @@
+Invoking command in '/home/ros2/ROS2/plumbing_ws/build/metapkg': /usr/bin/cmake /home/ros2/ROS2/plumbing_ws/src/metapkg -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/metapkg
+Invoked command in '/home/ros2/ROS2/plumbing_ws/build/metapkg' returned '1': /usr/bin/cmake /home/ros2/ROS2/plumbing_ws/src/metapkg -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/metapkg

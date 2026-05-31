@@ -1,0 +1,70 @@
+1、创建功能包指令
+    ros2 pkg create --build-type ament_cmake <pkg_name_cpp> -dependencies rclcpp --node-name <node_name>
+    ros2 pkg create --build-type ament_cmake cpp03_action --dependencies rclcpp rclcpp_action base_interface_cpp --node-name demo01_action_server
+
+2、编译指令
+    colcon build --packages-select <pkg_name>
+
+3、运行指令
+    ros2 run <pkg_name> <exe_name>
+
+4、查看话题命令
+    ros2 topic echo <topic_name>
+
+5、自定义数据类型
+    自定义包下创建msg/CustomMsg.msg
+
+    package.xml
+        <build_depend>rosidl_default_generators</build_depend>
+        <exec_depend>rosidl_default_runtime</exec_depend>
+        <member_of_group>rosidl_interface_packages</member_of_group>
+
+    CMakeLists.txt
+        find_package(rosidl_default_generators REQUIRED)
+        rosidl_generate_interfaces(${PROJECT_NAME}
+        "msg/CustomMsg.msg"
+        )
+
+    ros2 interface show <pkg_name>/msg/CustomMsg
+
+6、自定义数据类型 
+    头文件位于install/<pkg_name>/include
+    命名空间同创建文件一致
+
+7、调试服务
+    ros2 service call <topic_name> <data_type> "{'num1': <data1> , 'num2': <data2>}"
+    ros2 service call custom_service base_interface_cpp/srv/CustomSrv "{'num1': 1 , 'num2': 2}"
+
+8、调试动作
+    ros2 action send_goal /<topic_name> <data_type> -f "{'num': <data1>}"
+    ros2 action send_goal /action_custom base_interface_cpp/action/CustomAct -f "{'num': 3}"
+
+9、调试参数
+    ros2 param list
+    ros2 param get <node_name> <param_name>
+
+11、域ID
+    默认为0,[0,101]
+    export ROS_DOMAIN_ID=8，可以更改启动节点ID
+
+12、节点重名问题
+    A.设置命名空间
+        ros2 run <pkg_name> <node_name> --ros-args --remap __ns:=/<namespace>
+        该节点加上了前缀 /<namespace>
+        eg ros2 run turtlesim turtlesim_node --ros-args --remap __ns:=/t1
+    B.起别名      
+        ros2 run <pkg_name> <node_name> --ros-args --remap __name:=<new_node_name>
+    C.使用launch文件
+        CMakeLists 添加：
+        install(DIRECTORY launch DESTINATION share/${PROJECT_NAME})
+        ros2 launch <pkg_name> xxx.py/xml/yaml
+    D.在构造函数中 添加 namespace 
+
+13、urdf
+    urdf_to_graphviz xxx.urdf 
+
+14、旋转轴调试
+    ros2 run joint_state_publisher_gui joint_state_publisher_gui
+
+15、启动slam_toolbox 
+    ros2 launch slam_toolbox online_async_launch.py  use_sim_time:=True

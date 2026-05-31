@@ -1,0 +1,1 @@
+/home/ros2/ROS2/RTABmap_ws/build/rtabmap_sync/cmake/extra_configs.cmake

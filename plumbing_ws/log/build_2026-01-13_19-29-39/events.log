@@ -1,0 +1,1117 @@
+[0.000000] (-) TimerEvent: {}
+[0.000680] (base_interface_cpp) JobQueued: {'identifier': 'base_interface_cpp', 'dependencies': OrderedDict()}
+[0.000753] (cpp04_param) JobQueued: {'identifier': 'cpp04_param', 'dependencies': OrderedDict()}
+[0.000809] (cpp01_topic) JobQueued: {'identifier': 'cpp01_topic', 'dependencies': OrderedDict([('base_interface_cpp', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp')])}
+[0.000866] (cpp02_service) JobQueued: {'identifier': 'cpp02_service', 'dependencies': OrderedDict([('base_interface_cpp', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp')])}
+[0.000921] (cpp03_action) JobQueued: {'identifier': 'cpp03_action', 'dependencies': OrderedDict([('base_interface_cpp', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp')])}
+[0.000974] (base_interface_cpp) JobStarted: {'identifier': 'base_interface_cpp'}
+[0.010515] (cpp04_param) JobStarted: {'identifier': 'cpp04_param'}
+[0.016253] (base_interface_cpp) JobProgress: {'identifier': 'base_interface_cpp', 'progress': 'cmake'}
+[0.017390] (base_interface_cpp) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/ROS2/plumbing_ws/src/base_interface_cpp', '-DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.023616] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'cmake'}
+[0.025207] (cpp04_param) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/ROS2/plumbing_ws/src/cpp04_param', '-DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/cpp04_param'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp04_param', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp04_param'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.097779] (-) TimerEvent: {}
+[0.198469] (-) TimerEvent: {}
+[0.225041] (cpp04_param) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.225995] (base_interface_cpp) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.298753] (-) TimerEvent: {}
+[0.399325] (-) TimerEvent: {}
+[0.401155] (base_interface_cpp) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.415623] (cpp04_param) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.431431] (base_interface_cpp) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.431947] (cpp04_param) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.499858] (-) TimerEvent: {}
+[0.570390] (base_interface_cpp) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.571075] (cpp04_param) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.585865] (base_interface_cpp) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.587321] (base_interface_cpp) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.587782] (cpp04_param) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.588297] (cpp04_param) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.588683] (base_interface_cpp) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.589003] (cpp04_param) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.597550] (cpp04_param) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.597772] (base_interface_cpp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.600715] (-) TimerEvent: {}
+[0.702038] (-) TimerEvent: {}
+[0.741514] (base_interface_cpp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.745722] (cpp04_param) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.760141] (base_interface_cpp) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.760875] (base_interface_cpp) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.761704] (base_interface_cpp) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.762141] (cpp04_param) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.762729] (cpp04_param) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.763767] (cpp04_param) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.772510] (base_interface_cpp) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.773003] (cpp04_param) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.802753] (-) TimerEvent: {}
+[0.903299] (-) TimerEvent: {}
+[1.004138] (-) TimerEvent: {}
+[1.017615] (cpp04_param) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.041609] (base_interface_cpp) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.105124] (-) TimerEvent: {}
+[1.183139] (cpp04_param) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.193239] (base_interface_cpp) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.200932] (base_interface_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.206211] (-) TimerEvent: {}
+[1.215108] (base_interface_cpp) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.269935] (cpp04_param) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.277460] (cpp04_param) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.292278] (cpp04_param) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.297531] (base_interface_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.306361] (-) TimerEvent: {}
+[1.320336] (cpp04_param) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.347999] (cpp04_param) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.406497] (-) TimerEvent: {}
+[1.447476] (cpp04_param) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.453102] (cpp04_param) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.506761] (-) TimerEvent: {}
+[1.607914] (-) TimerEvent: {}
+[1.633408] (cpp04_param) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.679786] (cpp04_param) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.708595] (-) TimerEvent: {}
+[1.748886] (cpp04_param) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.766124] (cpp04_param) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.809136] (-) TimerEvent: {}
+[1.889124] (cpp04_param) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.889974] (cpp04_param) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.909473] (-) TimerEvent: {}
+[2.005739] (cpp04_param) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[2.007688] (cpp04_param) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[2.009649] (-) TimerEvent: {}
+[2.029569] (base_interface_cpp) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.111433] (-) TimerEvent: {}
+[2.140833] (cpp04_param) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.212027] (-) TimerEvent: {}
+[2.311782] (cpp04_param) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.312304] (-) TimerEvent: {}
+[2.313188] (cpp04_param) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ros2/ROS2/plumbing_ws/src/cpp04_param/include>\n'}
+[2.313501] (cpp04_param) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.315609] (cpp04_param) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.318975] (cpp04_param) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.319386] (cpp04_param) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.320461] (cpp04_param) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.324662] (cpp04_param) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.366831] (cpp04_param) StdoutLine: {'line': b'-- Generating done\n'}
+[2.378498] (cpp04_param) StdoutLine: {'line': b'-- Build files have been written to: /home/ros2/ROS2/plumbing_ws/build/cpp04_param\n'}
+[2.396580] (cpp04_param) CommandEnded: {'returncode': 0}
+[2.397788] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'build'}
+[2.400289] (cpp04_param) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS2/plumbing_ws/build/cpp04_param', '--', '-j8', '-l8'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp04_param', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp04_param'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.413026] (-) TimerEvent: {}
+[2.420042] (base_interface_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.485989] (cpp04_param) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/demo00_param.dir/src/param.cpp.o\x1b[0m\n'}
+[2.486467] (cpp04_param) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/demo00_param.dir/src/demo00_param.cpp.o\x1b[0m\n'}
+[2.486819] (cpp04_param) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/demo02_param_client.dir/src/demo02_param_client.cpp.o\x1b[0m\n'}
+[2.487098] (cpp04_param) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/demo01_param_server.dir/src/demo01_param_server.cpp.o\x1b[0m\n'}
+[2.487289] (cpp04_param) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/demo02_param_client.dir/src/param.cpp.o\x1b[0m\n'}
+[2.487488] (cpp04_param) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/demo01_param_server.dir/src/param.cpp.o\x1b[0m\n'}
+[2.513653] (-) TimerEvent: {}
+[2.615730] (-) TimerEvent: {}
+[2.718132] (-) TimerEvent: {}
+[2.820205] (-) TimerEvent: {}
+[2.923632] (-) TimerEvent: {}
+[3.028485] (-) TimerEvent: {}
+[3.129331] (-) TimerEvent: {}
+[3.179522] (base_interface_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.220295] (base_interface_cpp) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[3.223272] (base_interface_cpp) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.229677] (-) TimerEvent: {}
+[3.327204] (base_interface_cpp) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[3.327826] (base_interface_cpp) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.328070] (base_interface_cpp) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.328228] (base_interface_cpp) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.330018] (-) TimerEvent: {}
+[3.431079] (-) TimerEvent: {}
+[3.438803] (base_interface_cpp) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[3.531412] (-) TimerEvent: {}
+[3.609807] (base_interface_cpp) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.632196] (-) TimerEvent: {}
+[3.670819] (base_interface_cpp) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.673227] (base_interface_cpp) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.681929] (base_interface_cpp) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.734505] (-) TimerEvent: {}
+[3.760263] (base_interface_cpp) StdoutLine: {'line': b'-- Generating done\n'}
+[3.788932] (base_interface_cpp) StdoutLine: {'line': b'-- Build files have been written to: /home/ros2/ROS2/plumbing_ws/build/base_interface_cpp\n'}
+[3.805856] (base_interface_cpp) CommandEnded: {'returncode': 0}
+[3.807126] (base_interface_cpp) JobProgress: {'identifier': 'base_interface_cpp', 'progress': 'build'}
+[3.809027] (base_interface_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp', '--', '-j8', '-l8'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.834807] (-) TimerEvent: {}
+[3.937124] (base_interface_cpp) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.937657] (-) TimerEvent: {}
+[3.971661] (base_interface_cpp) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[4.040500] (-) TimerEvent: {}
+[4.133155] (base_interface_cpp) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_copy_base_interface_cpp\n'}
+[4.140673] (-) TimerEvent: {}
+[4.241515] (-) TimerEvent: {}
+[4.342166] (-) TimerEvent: {}
+[4.442902] (-) TimerEvent: {}
+[4.545161] (-) TimerEvent: {}
+[4.647130] (-) TimerEvent: {}
+[4.748005] (-) TimerEvent: {}
+[4.853760] (-) TimerEvent: {}
+[4.954313] (-) TimerEvent: {}
+[5.055384] (-) TimerEvent: {}
+[5.156541] (-) TimerEvent: {}
+[5.260961] (-) TimerEvent: {}
+[5.277018] (base_interface_cpp) StdoutLine: {'line': b'running egg_info\n'}
+[5.279395] (base_interface_cpp) StdoutLine: {'line': b'creating base_interface_cpp.egg-info\n'}
+[5.283891] (base_interface_cpp) StdoutLine: {'line': b'writing base_interface_cpp.egg-info/PKG-INFO\n'}
+[5.284482] (base_interface_cpp) StdoutLine: {'line': b'writing dependency_links to base_interface_cpp.egg-info/dependency_links.txt\n'}
+[5.284930] (base_interface_cpp) StdoutLine: {'line': b'writing top-level names to base_interface_cpp.egg-info/top_level.txt\n'}
+[5.285709] (base_interface_cpp) StdoutLine: {'line': b"writing manifest file 'base_interface_cpp.egg-info/SOURCES.txt'\n"}
+[5.305855] (base_interface_cpp) StdoutLine: {'line': b"reading manifest file 'base_interface_cpp.egg-info/SOURCES.txt'\n"}
+[5.307780] (base_interface_cpp) StdoutLine: {'line': b"writing manifest file 'base_interface_cpp.egg-info/SOURCES.txt'\n"}
+[5.361142] (-) TimerEvent: {}
+[5.463393] (-) TimerEvent: {}
+[5.554613] (base_interface_cpp) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_base_interface_cpp_egg\n'}
+[5.563552] (-) TimerEvent: {}
+[5.668183] (-) TimerEvent: {}
+[5.769969] (-) TimerEvent: {}
+[5.870735] (-) TimerEvent: {}
+[5.971330] (-) TimerEvent: {}
+[6.072014] (-) TimerEvent: {}
+[6.177044] (-) TimerEvent: {}
+[6.198414] (base_interface_cpp) StdoutLine: {'line': b'[  4%] Built target base_interface_cpp__cpp\n'}
+[6.277387] (-) TimerEvent: {}
+[6.294203] (base_interface_cpp) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.300100] (base_interface_cpp) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.316029] (base_interface_cpp) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.379853] (-) TimerEvent: {}
+[6.482513] (-) TimerEvent: {}
+[6.583407] (-) TimerEvent: {}
+[6.685223] (-) TimerEvent: {}
+[6.787813] (-) TimerEvent: {}
+[6.804091] (base_interface_cpp) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_generator_c.dir/rosidl_generator_c/base_interface_cpp/srv/detail/custom_srv__functions.c.o\x1b[0m\n'}
+[6.813053] (base_interface_cpp) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_generator_c.dir/rosidl_generator_c/base_interface_cpp/msg/detail/custom_msg__functions.c.o\x1b[0m\n'}
+[6.813425] (base_interface_cpp) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_generator_c.dir/rosidl_generator_c/base_interface_cpp/action/detail/custom_act__functions.c.o\x1b[0m\n'}
+[6.888063] (-) TimerEvent: {}
+[6.989502] (-) TimerEvent: {}
+[7.095801] (-) TimerEvent: {}
+[7.196935] (-) TimerEvent: {}
+[7.297763] (-) TimerEvent: {}
+[7.401724] (-) TimerEvent: {}
+[7.502716] (-) TimerEvent: {}
+[7.566225] (base_interface_cpp) StdoutLine: {'line': b'[ 19%] \x1b[32m\x1b[1mLinking C shared library libbase_interface_cpp__rosidl_generator_c.so\x1b[0m\n'}
+[7.603119] (-) TimerEvent: {}
+[7.704386] (-) TimerEvent: {}
+[7.806036] (-) TimerEvent: {}
+[7.908037] (-) TimerEvent: {}
+[7.915621] (base_interface_cpp) StdoutLine: {'line': b'[ 19%] Built target base_interface_cpp__rosidl_generator_c\n'}
+[8.010884] (base_interface_cpp) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[8.011299] (-) TimerEvent: {}
+[8.020591] (base_interface_cpp) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[8.020921] (base_interface_cpp) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[8.112269] (-) TimerEvent: {}
+[8.216374] (-) TimerEvent: {}
+[8.319920] (-) TimerEvent: {}
+[8.416884] (base_interface_cpp) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interface_cpp/action/detail/dds_fastrtps/custom_act__type_support.cpp.o\x1b[0m\n'}
+[8.417398] (base_interface_cpp) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interface_cpp/msg/detail/dds_fastrtps/custom_msg__type_support.cpp.o\x1b[0m\n'}
+[8.420726] (-) TimerEvent: {}
+[8.426146] (base_interface_cpp) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interface_cpp/srv/detail/dds_fastrtps/custom_srv__type_support.cpp.o\x1b[0m\n'}
+[8.457185] (base_interface_cpp) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interface_cpp/msg/custom_msg__type_support.cpp.o\x1b[0m\n'}
+[8.520908] (-) TimerEvent: {}
+[8.621437] (-) TimerEvent: {}
+[8.721916] (-) TimerEvent: {}
+[8.826728] (-) TimerEvent: {}
+[8.930717] (-) TimerEvent: {}
+[9.031384] (-) TimerEvent: {}
+[9.132447] (-) TimerEvent: {}
+[9.236733] (-) TimerEvent: {}
+[9.337845] (-) TimerEvent: {}
+[9.371462] (base_interface_cpp) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interface_cpp/msg/detail/custom_msg__type_support.cpp.o\x1b[0m\n'}
+[9.438280] (-) TimerEvent: {}
+[9.540407] (-) TimerEvent: {}
+[9.641851] (-) TimerEvent: {}
+[9.742454] (-) TimerEvent: {}
+[9.846172] (-) TimerEvent: {}
+[9.946758] (-) TimerEvent: {}
+[9.961986] (base_interface_cpp) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interface_cpp/msg/custom_msg__type_support.cpp.o\x1b[0m\n'}
+[10.050176] (-) TimerEvent: {}
+[10.153010] (-) TimerEvent: {}
+[10.241959] (base_interface_cpp) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interface_cpp/srv/custom_srv__type_support.cpp.o\x1b[0m\n'}
+[10.254375] (-) TimerEvent: {}
+[10.286589] (base_interface_cpp) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interface_cpp/srv/custom_srv__type_support.cpp.o\x1b[0m\n'}
+[10.320045] (base_interface_cpp) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interface_cpp/msg/detail/custom_msg__type_support.c.o\x1b[0m\n'}
+[10.356769] (-) TimerEvent: {}
+[10.460823] (-) TimerEvent: {}
+[10.461862] (base_interface_cpp) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interface_cpp/action/custom_act__type_support.cpp.o\x1b[0m\n'}
+[10.561000] (-) TimerEvent: {}
+[10.661681] (-) TimerEvent: {}
+[10.727952] (base_interface_cpp) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interface_cpp/srv/detail/custom_srv__type_support.c.o\x1b[0m\n'}
+[10.763864] (-) TimerEvent: {}
+[10.854580] (base_interface_cpp) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interface_cpp/action/custom_act__type_support.cpp.o\x1b[0m\n'}
+[10.868696] (-) TimerEvent: {}
+[10.909382] (base_interface_cpp) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interface_cpp/msg/detail/custom_msg__type_support_c.cpp.o\x1b[0m\n'}
+[10.912606] (base_interface_cpp) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interface_cpp/srv/detail/custom_srv__type_support_c.cpp.o\x1b[0m\n'}
+[10.919790] (base_interface_cpp) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interface_cpp__rosidl_typesupport_c.so\x1b[0m\n'}
+[10.968855] (-) TimerEvent: {}
+[10.984195] (base_interface_cpp) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interface_cpp/action/detail/custom_act__type_support.c.o\x1b[0m\n'}
+[11.069041] (-) TimerEvent: {}
+[11.173784] (-) TimerEvent: {}
+[11.217347] (base_interface_cpp) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libbase_interface_cpp__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[11.252906] (base_interface_cpp) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interface_cpp/srv/detail/custom_srv__type_support.cpp.o\x1b[0m\n'}
+[11.272065] (base_interface_cpp) StdoutLine: {'line': b'[ 63%] Built target base_interface_cpp__rosidl_typesupport_c\n'}
+[11.273970] (-) TimerEvent: {}
+[11.313207] (base_interface_cpp) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interface_cpp/action/detail/custom_act__type_support.cpp.o\x1b[0m\n'}
+[11.374462] (-) TimerEvent: {}
+[11.383237] (base_interface_cpp) StdoutLine: {'line': b'[ 65%] Built target base_interface_cpp__rosidl_typesupport_introspection_c\n'}
+[11.456451] (base_interface_cpp) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/base_interface_cpp__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interface_cpp/action/detail/custom_act__type_support_c.cpp.o\x1b[0m\n'}
+[11.474644] (-) TimerEvent: {}
+[11.575396] (-) TimerEvent: {}
+[11.678572] (-) TimerEvent: {}
+[11.779179] (-) TimerEvent: {}
+[11.883926] (-) TimerEvent: {}
+[11.984578] (-) TimerEvent: {}
+[12.085230] (-) TimerEvent: {}
+[12.185764] (-) TimerEvent: {}
+[12.287066] (-) TimerEvent: {}
+[12.388983] (-) TimerEvent: {}
+[12.490815] (-) TimerEvent: {}
+[12.592250] (-) TimerEvent: {}
+[12.695575] (-) TimerEvent: {}
+[12.799802] (-) TimerEvent: {}
+[12.872479] (base_interface_cpp) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interface_cpp__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[12.900830] (-) TimerEvent: {}
+[13.001590] (-) TimerEvent: {}
+[13.035733] (base_interface_cpp) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interface_cpp__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[13.103637] (-) TimerEvent: {}
+[13.145946] (base_interface_cpp) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interface_cpp__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[13.194770] (base_interface_cpp) StdoutLine: {'line': b'[ 74%] Built target base_interface_cpp__rosidl_typesupport_fastrtps_cpp\n'}
+[13.203832] (-) TimerEvent: {}
+[13.224386] (base_interface_cpp) StdoutLine: {'line': b'[ 74%] Built target base_interface_cpp__rosidl_typesupport_cpp\n'}
+[13.306932] (-) TimerEvent: {}
+[13.407610] (-) TimerEvent: {}
+[13.509005] (-) TimerEvent: {}
+[13.609852] (-) TimerEvent: {}
+[13.618059] (base_interface_cpp) StdoutLine: {'line': b'[ 74%] Built target base_interface_cpp__rosidl_typesupport_fastrtps_c\n'}
+[13.711770] (-) TimerEvent: {}
+[13.813313] (-) TimerEvent: {}
+[13.914459] (-) TimerEvent: {}
+[14.016919] (-) TimerEvent: {}
+[14.120942] (-) TimerEvent: {}
+[14.225631] (-) TimerEvent: {}
+[14.247510] (base_interface_cpp) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interface_cpp__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[14.326591] (-) TimerEvent: {}
+[14.432474] (-) TimerEvent: {}
+[14.488251] (base_interface_cpp) StdoutLine: {'line': b'[ 76%] Built target base_interface_cpp__rosidl_typesupport_introspection_cpp\n'}
+[14.529179] (base_interface_cpp) StdoutLine: {'line': b'[ 76%] Built target base_interface_cpp\n'}
+[14.532696] (-) TimerEvent: {}
+[14.572948] (base_interface_cpp) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[14.633717] (-) TimerEvent: {}
+[14.735598] (-) TimerEvent: {}
+[14.836148] (-) TimerEvent: {}
+[14.937031] (-) TimerEvent: {}
+[15.042387] (-) TimerEvent: {}
+[15.144846] (-) TimerEvent: {}
+[15.245369] (-) TimerEvent: {}
+[15.346521] (-) TimerEvent: {}
+[15.447564] (-) TimerEvent: {}
+[15.549377] (-) TimerEvent: {}
+[15.650853] (-) TimerEvent: {}
+[15.756593] (-) TimerEvent: {}
+[15.857208] (-) TimerEvent: {}
+[15.957803] (-) TimerEvent: {}
+[16.058764] (-) TimerEvent: {}
+[16.160736] (-) TimerEvent: {}
+[16.261396] (-) TimerEvent: {}
+[16.363770] (-) TimerEvent: {}
+[16.465634] (-) TimerEvent: {}
+[16.566712] (-) TimerEvent: {}
+[16.670543] (-) TimerEvent: {}
+[16.771453] (-) TimerEvent: {}
+[16.873411] (-) TimerEvent: {}
+[16.971124] (base_interface_cpp) StdoutLine: {'line': b'[ 78%] Built target base_interface_cpp__py\n'}
+[16.974106] (-) TimerEvent: {}
+[17.012478] (base_interface_cpp) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_generator_py.dir/rosidl_generator_py/base_interface_cpp/srv/_custom_srv_s.c.o\x1b[0m\n'}
+[17.016915] (base_interface_cpp) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_generator_py.dir/rosidl_generator_py/base_interface_cpp/msg/_custom_msg_s.c.o\x1b[0m\n'}
+[17.024091] (base_interface_cpp) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_generator_py.dir/rosidl_generator_py/base_interface_cpp/action/_custom_act_s.c.o\x1b[0m\n'}
+[17.076225] (-) TimerEvent: {}
+[17.177105] (-) TimerEvent: {}
+[17.240258] (cpp04_param) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX executable demo00_param\x1b[0m\n'}
+[17.277971] (-) TimerEvent: {}
+[17.355755] (base_interface_cpp) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/base_interface_cpp/libbase_interface_cpp__rosidl_generator_py.so\x1b[0m\n'}
+[17.378241] (-) TimerEvent: {}
+[17.455615] (base_interface_cpp) StdoutLine: {'line': b'[ 87%] Built target base_interface_cpp__rosidl_generator_py\n'}
+[17.478490] (-) TimerEvent: {}
+[17.490890] (base_interface_cpp) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/base_interface_cpp/_base_interface_cpp_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[17.491197] (base_interface_cpp) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/base_interface_cpp/_base_interface_cpp_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[17.493260] (base_interface_cpp) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/base_interface_cpp__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/base_interface_cpp/_base_interface_cpp_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[17.581584] (-) TimerEvent: {}
+[17.623251] (cpp04_param) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking CXX executable demo02_param_client\x1b[0m\n'}
+[17.654358] (cpp04_param) StdoutLine: {'line': b'[ 88%] Built target demo00_param\n'}
+[17.682337] (-) TimerEvent: {}
+[17.713572] (base_interface_cpp) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[17.733573] (base_interface_cpp) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[17.742782] (base_interface_cpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[17.783540] (-) TimerEvent: {}
+[17.794852] (base_interface_cpp) StdoutLine: {'line': b'[100%] Built target base_interface_cpp__rosidl_typesupport_introspection_c__pyext\n'}
+[17.811955] (base_interface_cpp) StdoutLine: {'line': b'[100%] Built target base_interface_cpp__rosidl_typesupport_c__pyext\n'}
+[17.821547] (base_interface_cpp) StdoutLine: {'line': b'[100%] Built target base_interface_cpp__rosidl_typesupport_fastrtps_c__pyext\n'}
+[17.848800] (base_interface_cpp) CommandEnded: {'returncode': 0}
+[17.850725] (base_interface_cpp) JobProgress: {'identifier': 'base_interface_cpp', 'progress': 'install'}
+[17.868409] (base_interface_cpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[17.870276] (cpp04_param) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo01_param_server\x1b[0m\n'}
+[17.882538] (base_interface_cpp) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.883042] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/ament_index/resource_index/rosidl_interfaces/base_interface_cpp\n'}
+[17.883415] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp\n'}
+[17.883759] (-) TimerEvent: {}
+[17.883973] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action\n'}
+[17.884127] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail\n'}
+[17.884255] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__functions.h\n'}
+[17.884574] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__type_support.h\n'}
+[17.884715] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__functions.c\n'}
+[17.885082] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__struct.h\n'}
+[17.885230] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/custom_act.h\n'}
+[17.885908] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv\n'}
+[17.886144] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/custom_srv.h\n'}
+[17.886435] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail\n'}
+[17.886577] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__functions.c\n'}
+[17.886808] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__functions.h\n'}
+[17.886990] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__struct.h\n'}
+[17.887271] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__type_support.h\n'}
+[17.887506] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg\n'}
+[17.887708] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/rosidl_generator_c__visibility_control.h\n'}
+[17.888506] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail\n'}
+[17.888928] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__functions.c\n'}
+[17.889185] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__functions.h\n'}
+[17.889369] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__struct.h\n'}
+[17.889568] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__type_support.h\n'}
+[17.889708] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/custom_msg.h\n'}
+[17.890029] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/environment/library_path.sh\n'}
+[17.890382] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/environment/library_path.dsv\n'}
+[17.890778] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_generator_c.so\n'}
+[17.891643] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_generator_c.so" to ""\n'}
+[17.892015] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp\n'}
+[17.892219] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action\n'}
+[17.892420] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail\n'}
+[17.892727] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__rosidl_typesupport_fastrtps_c.h\n'}
+[17.893203] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv\n'}
+[17.893352] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail\n'}
+[17.893481] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__rosidl_typesupport_fastrtps_c.h\n'}
+[17.893600] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg\n'}
+[17.893748] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail\n'}
+[17.893877] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__rosidl_typesupport_fastrtps_c.h\n'}
+[17.894056] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[17.894319] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_fastrtps_c.so\n'}
+[17.894875] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[17.895145] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp\n'}
+[17.895399] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action\n'}
+[17.895611] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail\n'}
+[17.896011] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__type_support.c\n'}
+[17.896184] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__rosidl_typesupport_introspection_c.h\n'}
+[17.896377] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv\n'}
+[17.896499] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail\n'}
+[17.896645] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__type_support.c\n'}
+[17.896852] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__rosidl_typesupport_introspection_c.h\n'}
+[17.896936] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg\n'}
+[17.897022] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail\n'}
+[17.897262] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__type_support.c\n'}
+[17.897467] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__rosidl_typesupport_introspection_c.h\n'}
+[17.897558] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[17.897764] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_introspection_c.so\n'}
+[17.898491] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_introspection_c.so" to ""\n'}
+[17.898676] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_c.so\n'}
+[17.899463] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_c.so" to ""\n'}
+[17.899727] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp\n'}
+[17.899928] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action\n'}
+[17.900032] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail\n'}
+[17.900121] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__struct.hpp\n'}
+[17.900420] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__builder.hpp\n'}
+[17.900658] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__traits.hpp\n'}
+[17.900873] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__type_support.hpp\n'}
+[17.901093] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/custom_act.hpp\n'}
+[17.901324] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv\n'}
+[17.901632] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/custom_srv.hpp\n'}
+[17.901845] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail\n'}
+[17.902119] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__type_support.hpp\n'}
+[17.902259] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__struct.hpp\n'}
+[17.902524] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__traits.hpp\n'}
+[17.902848] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__builder.hpp\n'}
+[17.903088] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg\n'}
+[17.903206] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/custom_msg.hpp\n'}
+[17.903509] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail\n'}
+[17.903669] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__type_support.hpp\n'}
+[17.903791] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__struct.hpp\n'}
+[17.904237] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__builder.hpp\n'}
+[17.904458] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__traits.hpp\n'}
+[17.904710] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[17.904988] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp\n'}
+[17.905232] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action\n'}
+[17.905460] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail\n'}
+[17.905664] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/dds_fastrtps\n'}
+[17.906056] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.906186] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv\n'}
+[17.906376] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail\n'}
+[17.906550] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/dds_fastrtps\n'}
+[17.906851] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.906984] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg\n'}
+[17.907093] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[17.907299] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail\n'}
+[17.907530] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.907639] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/dds_fastrtps\n'}
+[17.907837] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_fastrtps_cpp.so\n'}
+[17.908691] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[17.908974] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp\n'}
+[17.909104] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action\n'}
+[17.909223] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail\n'}
+[17.909356] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.909607] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/action/detail/custom_act__type_support.cpp\n'}
+[17.909921] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv\n'}
+[17.910026] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail\n'}
+[17.910124] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__type_support.cpp\n'}
+[17.910362] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/srv/detail/custom_srv__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.910599] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg\n'}
+[17.910702] (base_interface_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail\n'}
+[17.910803] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__type_support.cpp\n'}
+[17.911082] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/include/base_interface_cpp/base_interface_cpp/msg/detail/custom_msg__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.911307] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_introspection_cpp.so\n'}
+[17.912022] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[17.912367] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_cpp.so\n'}
+[17.913030] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_typesupport_cpp.so" to ""\n'}
+[17.913222] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/environment/pythonpath.sh\n'}
+[17.913494] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/environment/pythonpath.dsv\n'}
+[17.913811] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp-0.0.0-py3.10.egg-info\n'}
+[17.914453] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[17.914696] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[17.914937] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[17.915210] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[17.915521] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp\n'}
+[17.915773] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/action\n'}
+[17.916103] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/action/_custom_act_s.c\n'}
+[17.916370] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/action/__init__.py\n'}
+[17.916665] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/action/_custom_act.py\n'}
+[17.916911] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/_base_interface_cpp_s.ep.rosidl_typesupport_c.c\n'}
+[17.917329] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/_base_interface_cpp_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[17.917828] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/_base_interface_cpp_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[17.918144] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/libbase_interface_cpp__rosidl_generator_py.so\n'}
+[17.918534] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.918872] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.919242] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/srv\n'}
+[17.919579] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/srv/_custom_srv_s.c\n'}
+[17.919783] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/srv/_custom_srv.py\n'}
+[17.919982] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/srv/__init__.py\n'}
+[17.920356] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/__init__.py\n'}
+[17.920586] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.920904] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/msg\n'}
+[17.921350] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/msg/_custom_msg_s.c\n'}
+[17.921583] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/msg/__init__.py\n'}
+[17.921817] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/msg/_custom_msg.py\n'}
+[17.984570] (-) TimerEvent: {}
+[17.992950] (base_interface_cpp) StdoutLine: {'line': b"Listing '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp'...\n"}
+[17.993280] (base_interface_cpp) StdoutLine: {'line': b"Compiling '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/__init__.py'...\n"}
+[17.993436] (base_interface_cpp) StdoutLine: {'line': b"Listing '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/action'...\n"}
+[17.993551] (base_interface_cpp) StdoutLine: {'line': b"Compiling '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/action/__init__.py'...\n"}
+[17.993658] (base_interface_cpp) StdoutLine: {'line': b"Compiling '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/action/_custom_act.py'...\n"}
+[17.993759] (base_interface_cpp) StdoutLine: {'line': b"Listing '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/msg'...\n"}
+[17.993862] (base_interface_cpp) StdoutLine: {'line': b"Compiling '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/msg/__init__.py'...\n"}
+[17.993969] (base_interface_cpp) StdoutLine: {'line': b"Compiling '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/msg/_custom_msg.py'...\n"}
+[17.994083] (base_interface_cpp) StdoutLine: {'line': b"Listing '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/srv'...\n"}
+[17.994196] (base_interface_cpp) StdoutLine: {'line': b"Compiling '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/srv/__init__.py'...\n"}
+[17.994377] (base_interface_cpp) StdoutLine: {'line': b"Compiling '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/srv/_custom_srv.py'...\n"}
+[17.999738] (cpp04_param) StdoutLine: {'line': b'[100%] Built target demo02_param_client\n'}
+[18.002100] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.002705] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[18.003044] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.003850] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[18.004328] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.005114] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages/base_interface_cpp/base_interface_cpp_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[18.005336] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_generator_py.so\n'}
+[18.005992] (base_interface_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib/libbase_interface_cpp__rosidl_generator_py.so" to ""\n'}
+[18.006319] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/msg/CustomMsg.idl\n'}
+[18.006627] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/srv/CustomSrv.idl\n'}
+[18.007004] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/action/CustomAct.idl\n'}
+[18.007297] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/msg/CustomMsg.msg\n'}
+[18.007558] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/srv/CustomSrv.srv\n'}
+[18.007864] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/srv/CustomSrv_Request.msg\n'}
+[18.008340] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/srv/CustomSrv_Response.msg\n'}
+[18.008616] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/action/CustomAct.action\n'}
+[18.008879] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/ament_index/resource_index/package_run_dependencies/base_interface_cpp\n'}
+[18.009363] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/ament_index/resource_index/parent_prefix_path/base_interface_cpp\n'}
+[18.009611] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/environment/ament_prefix_path.sh\n'}
+[18.009894] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/environment/ament_prefix_path.dsv\n'}
+[18.010194] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/environment/path.sh\n'}
+[18.010405] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/environment/path.dsv\n'}
+[18.010719] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/local_setup.bash\n'}
+[18.010948] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/local_setup.sh\n'}
+[18.011308] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/local_setup.zsh\n'}
+[18.011802] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/local_setup.dsv\n'}
+[18.012068] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/package.dsv\n'}
+[18.012317] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/ament_index/resource_index/packages/base_interface_cpp\n'}
+[18.012710] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_generator_cExport.cmake\n'}
+[18.013010] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_generator_cExport-noconfig.cmake\n'}
+[18.013292] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[18.014205] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[18.014340] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cpp__rosidl_typesupport_introspection_cExport.cmake\n'}
+[18.014610] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cpp__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[18.014861] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cpp__rosidl_typesupport_cExport.cmake\n'}
+[18.015167] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cpp__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[18.015432] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_generator_cppExport.cmake\n'}
+[18.015779] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[18.016112] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[18.016554] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cpp__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[18.016986] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cpp__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[18.017124] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cpp__rosidl_typesupport_cppExport.cmake\n'}
+[18.017530] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cpp__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[18.017670] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_generator_pyExport.cmake\n'}
+[18.017911] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/export_base_interface_cpp__rosidl_generator_pyExport-noconfig.cmake\n'}
+[18.018273] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/rosidl_cmake-extras.cmake\n'}
+[18.018766] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[18.018938] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[18.019192] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[18.019497] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[18.019721] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[18.019919] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[18.020435] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cppConfig.cmake\n'}
+[18.020799] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake/base_interface_cppConfig-version.cmake\n'}
+[18.020936] (base_interface_cpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/package.xml\n'}
+[18.025144] (base_interface_cpp) CommandEnded: {'returncode': 0}
+[18.064978] (base_interface_cpp) JobEnded: {'identifier': 'base_interface_cpp', 'rc': 0}
+[18.066792] (cpp01_topic) JobStarted: {'identifier': 'cpp01_topic'}
+[18.072608] (cpp02_service) JobStarted: {'identifier': 'cpp02_service'}
+[18.078992] (cpp03_action) JobStarted: {'identifier': 'cpp03_action'}
+[18.084873] (-) TimerEvent: {}
+[18.087369] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'cmake'}
+[18.089387] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/ROS2/plumbing_ws/src/cpp01_topic', '-DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/cpp01_topic'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp01_topic', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp01_topic'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[18.098204] (cpp02_service) JobProgress: {'identifier': 'cpp02_service', 'progress': 'cmake'}
+[18.098344] (cpp02_service) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/ROS2/plumbing_ws/src/cpp02_service', '-DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/cpp02_service'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp02_service', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp02_service'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[18.103433] (cpp03_action) JobProgress: {'identifier': 'cpp03_action', 'progress': 'cmake'}
+[18.103539] (cpp03_action) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/ROS2/plumbing_ws/src/cpp03_action', '-DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/plumbing_ws/install/cpp03_action'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp03_action', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp03_action'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[18.185217] (-) TimerEvent: {}
+[18.194544] (cpp01_topic) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[18.200931] (cpp02_service) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[18.214345] (cpp03_action) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[18.216230] (cpp04_param) StdoutLine: {'line': b'[100%] Built target demo01_param_server\n'}
+[18.236892] (cpp04_param) CommandEnded: {'returncode': 0}
+[18.237669] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'install'}
+[18.239704] (cpp04_param) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/ROS2/plumbing_ws/build/cpp04_param'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp04_param', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp04_param'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[18.253009] (cpp04_param) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[18.253335] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/lib/cpp04_param/demo00_param\n'}
+[18.254312] (cpp04_param) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp04_param/lib/cpp04_param/demo00_param" to ""\n'}
+[18.254874] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/lib/cpp04_param/demo01_param_server\n'}
+[18.256026] (cpp04_param) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp04_param/lib/cpp04_param/demo01_param_server" to ""\n'}
+[18.256223] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/lib/cpp04_param/demo02_param_client\n'}
+[18.257265] (cpp04_param) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp04_param/lib/cpp04_param/demo02_param_client" to ""\n'}
+[18.257649] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/ament_index/resource_index/package_run_dependencies/cpp04_param\n'}
+[18.258124] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/ament_index/resource_index/parent_prefix_path/cpp04_param\n'}
+[18.258877] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.sh\n'}
+[18.259272] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.dsv\n'}
+[18.259533] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/environment/path.sh\n'}
+[18.259802] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/environment/path.dsv\n'}
+[18.260360] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/local_setup.bash\n'}
+[18.260574] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/local_setup.sh\n'}
+[18.261365] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/local_setup.zsh\n'}
+[18.261523] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/local_setup.dsv\n'}
+[18.261619] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/package.dsv\n'}
+[18.261784] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/ament_index/resource_index/packages/cpp04_param\n'}
+[18.261934] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig.cmake\n'}
+[18.262059] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig-version.cmake\n'}
+[18.263101] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp04_param/share/cpp04_param/package.xml\n'}
+[18.267022] (cpp04_param) CommandEnded: {'returncode': 0}
+[18.286688] (-) TimerEvent: {}
+[18.292785] (cpp04_param) JobEnded: {'identifier': 'cpp04_param', 'rc': 0}
+[18.311888] (cpp01_topic) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[18.312627] (cpp02_service) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[18.328962] (cpp02_service) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[18.329274] (cpp01_topic) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[18.337115] (cpp03_action) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[18.350248] (cpp03_action) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[18.389161] (-) TimerEvent: {}
+[18.450358] (cpp01_topic) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[18.452979] (cpp02_service) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[18.471740] (cpp02_service) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[18.472180] (cpp02_service) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[18.473033] (cpp02_service) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[18.478727] (cpp01_topic) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[18.479245] (cpp01_topic) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[18.479793] (cpp02_service) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[18.480035] (cpp01_topic) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[18.480237] (cpp03_action) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[18.486342] (cpp01_topic) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[18.489591] (-) TimerEvent: {}
+[18.496788] (cpp03_action) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[18.497906] (cpp03_action) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[18.498392] (cpp03_action) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[18.504437] (cpp03_action) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[18.590250] (-) TimerEvent: {}
+[18.634595] (cpp02_service) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[18.643749] (cpp01_topic) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[18.654088] (cpp02_service) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[18.654885] (cpp02_service) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[18.657497] (cpp02_service) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[18.657846] (cpp03_action) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[18.660062] (cpp02_service) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[18.665206] (cpp01_topic) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[18.665514] (cpp01_topic) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[18.665641] (cpp01_topic) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[18.667392] (cpp01_topic) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[18.672932] (cpp03_action) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[18.673446] (cpp03_action) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[18.674242] (cpp03_action) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[18.678057] (cpp03_action) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[18.690999] (-) TimerEvent: {}
+[18.792258] (-) TimerEvent: {}
+[18.896488] (-) TimerEvent: {}
+[18.948976] (cpp01_topic) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[18.952126] (cpp03_action) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[18.997668] (-) TimerEvent: {}
+[19.062112] (cpp02_service) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[19.098115] (-) TimerEvent: {}
+[19.147805] (cpp03_action) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[19.150958] (cpp01_topic) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[19.198804] (-) TimerEvent: {}
+[19.217347] (cpp01_topic) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[19.224878] (cpp03_action) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[19.226110] (cpp01_topic) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[19.226541] (cpp02_service) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[19.233849] (cpp03_action) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[19.241551] (cpp01_topic) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[19.249199] (cpp03_action) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[19.264887] (cpp01_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[19.272175] (cpp03_action) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[19.296078] (cpp01_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[19.299288] (-) TimerEvent: {}
+[19.301795] (cpp02_service) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[19.303184] (cpp03_action) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[19.311114] (cpp02_service) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[19.327402] (cpp02_service) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[19.352264] (cpp02_service) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[19.384632] (cpp01_topic) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[19.385136] (cpp02_service) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[19.388890] (cpp01_topic) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[19.390313] (cpp03_action) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[19.394581] (cpp03_action) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[19.399527] (-) TimerEvent: {}
+[19.474632] (cpp02_service) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[19.479261] (cpp02_service) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[19.500000] (-) TimerEvent: {}
+[19.534846] (cpp01_topic) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[19.537272] (cpp03_action) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[19.586252] (cpp01_topic) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[19.588838] (cpp03_action) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[19.600508] (-) TimerEvent: {}
+[19.639224] (cpp02_service) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[19.659203] (cpp01_topic) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[19.665875] (cpp03_action) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[19.674768] (cpp01_topic) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[19.680188] (cpp03_action) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[19.691303] (cpp02_service) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[19.701551] (-) TimerEvent: {}
+[19.761383] (cpp02_service) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[19.775838] (cpp02_service) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[19.798104] (cpp03_action) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[19.798528] (cpp01_topic) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[19.798943] (cpp01_topic) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[19.799080] (cpp03_action) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[19.801962] (-) TimerEvent: {}
+[19.902964] (-) TimerEvent: {}
+[19.906622] (cpp02_service) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[19.907504] (cpp02_service) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[19.919405] (cpp01_topic) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[19.921147] (cpp01_topic) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[19.921604] (cpp03_action) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[19.923605] (cpp03_action) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[20.003300] (-) TimerEvent: {}
+[20.038995] (cpp02_service) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[20.040860] (cpp02_service) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[20.041176] (cpp01_topic) StdoutLine: {'line': b'-- Found base_interface_cpp: 0.0.0 (/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake)\n'}
+[20.041545] (cpp03_action) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.16 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[20.103633] (-) TimerEvent: {}
+[20.125515] (cpp03_action) StdoutLine: {'line': b'-- Found base_interface_cpp: 0.0.0 (/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake)\n'}
+[20.147463] (cpp01_topic) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[20.156966] (cpp02_service) StdoutLine: {'line': b'-- Found base_interface_cpp: 0.0.0 (/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/share/base_interface_cpp/cmake)\n'}
+[20.164935] (cpp03_action) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[20.204206] (-) TimerEvent: {}
+[20.260389] (cpp02_service) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[20.301787] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[20.302126] (cpp01_topic) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ros2/ROS2/plumbing_ws/src/cpp01_topic/include>\n'}
+[20.302230] (cpp01_topic) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[20.302372] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[20.304172] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[20.304382] (-) TimerEvent: {}
+[20.304895] (cpp01_topic) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[20.305249] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[20.305598] (cpp03_action) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[20.305963] (cpp03_action) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ros2/ROS2/plumbing_ws/src/cpp03_action/include>\n'}
+[20.306094] (cpp03_action) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[20.307331] (cpp03_action) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[20.308299] (cpp01_topic) StdoutLine: {'line': b'-- Configuring done\n'}
+[20.309235] (cpp03_action) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[20.310403] (cpp03_action) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[20.310561] (cpp03_action) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[20.312688] (cpp03_action) StdoutLine: {'line': b'-- Configuring done\n'}
+[20.342962] (cpp03_action) StdoutLine: {'line': b'-- Generating done\n'}
+[20.354971] (cpp03_action) StdoutLine: {'line': b'-- Build files have been written to: /home/ros2/ROS2/plumbing_ws/build/cpp03_action\n'}
+[20.357024] (cpp01_topic) StdoutLine: {'line': b'-- Generating done\n'}
+[20.376901] (cpp03_action) CommandEnded: {'returncode': 0}
+[20.378125] (cpp03_action) JobProgress: {'identifier': 'cpp03_action', 'progress': 'build'}
+[20.379793] (cpp03_action) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS2/plumbing_ws/build/cpp03_action', '--', '-j8', '-l8'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp03_action', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp03_action'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[20.380584] (cpp01_topic) StdoutLine: {'line': b'-- Build files have been written to: /home/ros2/ROS2/plumbing_ws/build/cpp01_topic\n'}
+[20.400864] (cpp01_topic) CommandEnded: {'returncode': 0}
+[20.402057] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'build'}
+[20.402987] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS2/plumbing_ws/build/cpp01_topic', '--', '-j8', '-l8'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp01_topic', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp01_topic'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[20.403817] (cpp02_service) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[20.404910] (-) TimerEvent: {}
+[20.406300] (cpp02_service) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ros2/ROS2/plumbing_ws/src/cpp02_service/include>\n'}
+[20.406539] (cpp02_service) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[20.406630] (cpp02_service) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[20.406953] (cpp02_service) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[20.407074] (cpp02_service) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[20.407621] (cpp02_service) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[20.410303] (cpp02_service) StdoutLine: {'line': b'-- Configuring done\n'}
+[20.439446] (cpp02_service) StdoutLine: {'line': b'-- Generating done\n'}
+[20.449257] (cpp02_service) StdoutLine: {'line': b'-- Build files have been written to: /home/ros2/ROS2/plumbing_ws/build/cpp02_service\n'}
+[20.478293] (cpp03_action) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/demo01_action_server.dir/src/demo01_action.cpp.o\x1b[0m\n'}
+[20.478617] (cpp03_action) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/demo01_action_server.dir/src/demo01_action_server.cpp.o\x1b[0m\n'}
+[20.478746] (cpp03_action) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo02_action_client.dir/src/demo01_action.cpp.o\x1b[0m\n'}
+[20.478866] (cpp03_action) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/demo02_action_client.dir/src/demo02_action_client.cpp.o\x1b[0m\n'}
+[20.478983] (cpp02_service) CommandEnded: {'returncode': 0}
+[20.479704] (cpp02_service) JobProgress: {'identifier': 'cpp02_service', 'progress': 'build'}
+[20.479751] (cpp02_service) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS2/plumbing_ws/build/cpp02_service', '--', '-j8', '-l8'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp02_service', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp02_service'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[20.497342] (cpp01_topic) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/demo01_talker_str.dir/src/demo01_talker_str.cpp.o\x1b[0m\n'}
+[20.497722] (cpp01_topic) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/demo02_talker_custom.dir/src/demo02_talker_custom.cpp.o\x1b[0m\n'}
+[20.497848] (cpp01_topic) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/demo01_listener_str.dir/src/demo01_listener_str.cpp.o\x1b[0m\n'}
+[20.506585] (-) TimerEvent: {}
+[20.511198] (cpp01_topic) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo02_listener_custom.dir/src/demo02_listener_custom.cpp.o\x1b[0m\n'}
+[20.607912] (-) TimerEvent: {}
+[20.624148] (cpp02_service) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/demo01_server.dir/src/demo01_server.cpp.o\x1b[0m\n'}
+[20.627216] (cpp02_service) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo01_client.dir/src/demo01_client.cpp.o\x1b[0m\n'}
+[20.708504] (-) TimerEvent: {}
+[20.809922] (-) TimerEvent: {}
+[20.914344] (-) TimerEvent: {}
+[21.020210] (-) TimerEvent: {}
+[21.120868] (-) TimerEvent: {}
+[21.221588] (-) TimerEvent: {}
+[21.322258] (-) TimerEvent: {}
+[21.427618] (-) TimerEvent: {}
+[21.528308] (-) TimerEvent: {}
+[21.630986] (-) TimerEvent: {}
+[21.731673] (-) TimerEvent: {}
+[21.832792] (-) TimerEvent: {}
+[21.933381] (-) TimerEvent: {}
+[22.040702] (-) TimerEvent: {}
+[22.143245] (-) TimerEvent: {}
+[22.244151] (-) TimerEvent: {}
+[22.345751] (-) TimerEvent: {}
+[22.448221] (-) TimerEvent: {}
+[22.549860] (-) TimerEvent: {}
+[22.652400] (-) TimerEvent: {}
+[22.758276] (-) TimerEvent: {}
+[22.859437] (-) TimerEvent: {}
+[22.960201] (-) TimerEvent: {}
+[23.062031] (-) TimerEvent: {}
+[23.164653] (-) TimerEvent: {}
+[23.266227] (-) TimerEvent: {}
+[23.371664] (-) TimerEvent: {}
+[23.472469] (-) TimerEvent: {}
+[23.575798] (-) TimerEvent: {}
+[23.676974] (-) TimerEvent: {}
+[23.778566] (-) TimerEvent: {}
+[23.881320] (-) TimerEvent: {}
+[23.987137] (-) TimerEvent: {}
+[24.089185] (-) TimerEvent: {}
+[24.191415] (-) TimerEvent: {}
+[24.296394] (-) TimerEvent: {}
+[24.397658] (-) TimerEvent: {}
+[24.502086] (-) TimerEvent: {}
+[24.603026] (-) TimerEvent: {}
+[24.703891] (-) TimerEvent: {}
+[24.807262] (-) TimerEvent: {}
+[24.908000] (-) TimerEvent: {}
+[25.009598] (-) TimerEvent: {}
+[25.114217] (-) TimerEvent: {}
+[25.215020] (-) TimerEvent: {}
+[25.315808] (-) TimerEvent: {}
+[25.416532] (-) TimerEvent: {}
+[25.519866] (-) TimerEvent: {}
+[25.620546] (-) TimerEvent: {}
+[25.721260] (-) TimerEvent: {}
+[25.823364] (-) TimerEvent: {}
+[25.927879] (-) TimerEvent: {}
+[26.028689] (-) TimerEvent: {}
+[26.129815] (-) TimerEvent: {}
+[26.232672] (-) TimerEvent: {}
+[26.334165] (-) TimerEvent: {}
+[26.439100] (-) TimerEvent: {}
+[26.539954] (-) TimerEvent: {}
+[26.643859] (-) TimerEvent: {}
+[26.744929] (-) TimerEvent: {}
+[26.846493] (-) TimerEvent: {}
+[26.947468] (-) TimerEvent: {}
+[27.048823] (-) TimerEvent: {}
+[27.152842] (-) TimerEvent: {}
+[27.253579] (-) TimerEvent: {}
+[27.354630] (-) TimerEvent: {}
+[27.456981] (-) TimerEvent: {}
+[27.558290] (-) TimerEvent: {}
+[27.662127] (-) TimerEvent: {}
+[27.762889] (-) TimerEvent: {}
+[27.863603] (-) TimerEvent: {}
+[27.965765] (-) TimerEvent: {}
+[28.066530] (-) TimerEvent: {}
+[28.170142] (-) TimerEvent: {}
+[28.271749] (-) TimerEvent: {}
+[28.375458] (-) TimerEvent: {}
+[28.476353] (-) TimerEvent: {}
+[28.577202] (-) TimerEvent: {}
+[28.677884] (-) TimerEvent: {}
+[28.779955] (-) TimerEvent: {}
+[28.885134] (-) TimerEvent: {}
+[28.985853] (-) TimerEvent: {}
+[29.086630] (-) TimerEvent: {}
+[29.187308] (-) TimerEvent: {}
+[29.287876] (-) TimerEvent: {}
+[29.392862] (-) TimerEvent: {}
+[29.493571] (-) TimerEvent: {}
+[29.594200] (-) TimerEvent: {}
+[29.694857] (-) TimerEvent: {}
+[29.795459] (-) TimerEvent: {}
+[29.896293] (-) TimerEvent: {}
+[30.001975] (-) TimerEvent: {}
+[30.102535] (-) TimerEvent: {}
+[30.203948] (-) TimerEvent: {}
+[30.304799] (-) TimerEvent: {}
+[30.410779] (-) TimerEvent: {}
+[30.511424] (-) TimerEvent: {}
+[30.612106] (-) TimerEvent: {}
+[30.713837] (-) TimerEvent: {}
+[30.815859] (-) TimerEvent: {}
+[30.916956] (-) TimerEvent: {}
+[31.021593] (-) TimerEvent: {}
+[31.124800] (-) TimerEvent: {}
+[31.226104] (-) TimerEvent: {}
+[31.331021] (-) TimerEvent: {}
+[31.431658] (-) TimerEvent: {}
+[31.533367] (-) TimerEvent: {}
+[31.634502] (-) TimerEvent: {}
+[31.736198] (-) TimerEvent: {}
+[31.840968] (-) TimerEvent: {}
+[31.944927] (-) TimerEvent: {}
+[32.046519] (-) TimerEvent: {}
+[32.147366] (-) TimerEvent: {}
+[32.251495] (-) TimerEvent: {}
+[32.352094] (-) TimerEvent: {}
+[32.452854] (-) TimerEvent: {}
+[32.553664] (-) TimerEvent: {}
+[32.657648] (-) TimerEvent: {}
+[32.758286] (-) TimerEvent: {}
+[32.859664] (-) TimerEvent: {}
+[32.964050] (-) TimerEvent: {}
+[33.067780] (-) TimerEvent: {}
+[33.168416] (-) TimerEvent: {}
+[33.269027] (-) TimerEvent: {}
+[33.369904] (-) TimerEvent: {}
+[33.471783] (-) TimerEvent: {}
+[33.575743] (-) TimerEvent: {}
+[33.676360] (-) TimerEvent: {}
+[33.776985] (-) TimerEvent: {}
+[33.877887] (-) TimerEvent: {}
+[33.979508] (-) TimerEvent: {}
+[34.080352] (-) TimerEvent: {}
+[34.184886] (-) TimerEvent: {}
+[34.285720] (-) TimerEvent: {}
+[34.387024] (-) TimerEvent: {}
+[34.487595] (-) TimerEvent: {}
+[34.589077] (-) TimerEvent: {}
+[34.690352] (-) TimerEvent: {}
+[34.791757] (-) TimerEvent: {}
+[34.894549] (-) TimerEvent: {}
+[34.996214] (-) TimerEvent: {}
+[35.100053] (-) TimerEvent: {}
+[35.201228] (-) TimerEvent: {}
+[35.303942] (-) TimerEvent: {}
+[35.405082] (-) TimerEvent: {}
+[35.506956] (-) TimerEvent: {}
+[35.607660] (-) TimerEvent: {}
+[35.711391] (-) TimerEvent: {}
+[35.815930] (-) TimerEvent: {}
+[35.918812] (-) TimerEvent: {}
+[36.019447] (-) TimerEvent: {}
+[36.120205] (-) TimerEvent: {}
+[36.223787] (-) TimerEvent: {}
+[36.324424] (-) TimerEvent: {}
+[36.425028] (-) TimerEvent: {}
+[36.525905] (-) TimerEvent: {}
+[36.628876] (-) TimerEvent: {}
+[36.730075] (-) TimerEvent: {}
+[36.836685] (-) TimerEvent: {}
+[36.939274] (-) TimerEvent: {}
+[37.041032] (-) TimerEvent: {}
+[37.142547] (-) TimerEvent: {}
+[37.244922] (-) TimerEvent: {}
+[37.346639] (-) TimerEvent: {}
+[37.448877] (-) TimerEvent: {}
+[37.549776] (-) TimerEvent: {}
+[37.653230] (-) TimerEvent: {}
+[37.751275] (cpp02_service) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable demo01_server\x1b[0m\n'}
+[37.756917] (-) TimerEvent: {}
+[37.857674] (-) TimerEvent: {}
+[37.958167] (-) TimerEvent: {}
+[38.059438] (-) TimerEvent: {}
+[38.160997] (-) TimerEvent: {}
+[38.264499] (-) TimerEvent: {}
+[38.288751] (cpp02_service) StdoutLine: {'line': b'[ 75%] Built target demo01_server\n'}
+[38.366209] (-) TimerEvent: {}
+[38.467155] (-) TimerEvent: {}
+[38.568498] (-) TimerEvent: {}
+[38.669846] (-) TimerEvent: {}
+[38.771361] (-) TimerEvent: {}
+[38.811841] (cpp02_service) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo01_client\x1b[0m\n'}
+[38.827894] (cpp01_topic) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX executable demo01_talker_str\x1b[0m\n'}
+[38.871823] (-) TimerEvent: {}
+[38.972609] (-) TimerEvent: {}
+[39.073065] (-) TimerEvent: {}
+[39.173693] (-) TimerEvent: {}
+[39.219537] (cpp02_service) StdoutLine: {'line': b'[100%] Built target demo01_client\n'}
+[39.245075] (cpp02_service) CommandEnded: {'returncode': 0}
+[39.245803] (cpp02_service) JobProgress: {'identifier': 'cpp02_service', 'progress': 'install'}
+[39.245861] (cpp02_service) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/ROS2/plumbing_ws/build/cpp02_service'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp02_service', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp02_service'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[39.259421] (cpp02_service) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[39.259920] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/lib/cpp02_service/demo01_server\n'}
+[39.261769] (cpp02_service) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp02_service/lib/cpp02_service/demo01_server" to ""\n'}
+[39.262087] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/lib/cpp02_service/demo01_client\n'}
+[39.263861] (cpp02_service) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp02_service/lib/cpp02_service/demo01_client" to ""\n'}
+[39.264350] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/ament_index/resource_index/package_run_dependencies/cpp02_service\n'}
+[39.264741] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/ament_index/resource_index/parent_prefix_path/cpp02_service\n'}
+[39.265265] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.sh\n'}
+[39.265540] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.dsv\n'}
+[39.265901] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/environment/path.sh\n'}
+[39.266248] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/environment/path.dsv\n'}
+[39.266570] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/local_setup.bash\n'}
+[39.270694] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/local_setup.sh\n'}
+[39.270870] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/local_setup.zsh\n'}
+[39.271004] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/local_setup.dsv\n'}
+[39.271128] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/package.dsv\n'}
+[39.271248] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/ament_index/resource_index/packages/cpp02_service\n'}
+[39.271377] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig.cmake\n'}
+[39.271511] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig-version.cmake\n'}
+[39.271630] (cpp02_service) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp02_service/share/cpp02_service/package.xml\n'}
+[39.273892] (cpp02_service) CommandEnded: {'returncode': 0}
+[39.275279] (-) TimerEvent: {}
+[39.302269] (cpp02_service) JobEnded: {'identifier': 'cpp02_service', 'rc': 0}
+[39.342697] (cpp01_topic) StdoutLine: {'line': b'[ 62%] Built target demo01_talker_str\n'}
+[39.376116] (-) TimerEvent: {}
+[39.477217] (-) TimerEvent: {}
+[39.502428] (cpp03_action) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable demo02_action_client\x1b[0m\n'}
+[39.577672] (-) TimerEvent: {}
+[39.678520] (-) TimerEvent: {}
+[39.742477] (cpp01_topic) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable demo02_talker_custom\x1b[0m\n'}
+[39.778834] (-) TimerEvent: {}
+[39.843592] (cpp03_action) StdoutLine: {'line': b'[ 83%] Built target demo02_action_client\n'}
+[39.862622] (cpp03_action) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo01_action_server\x1b[0m\n'}
+[39.879499] (-) TimerEvent: {}
+[39.980118] (-) TimerEvent: {}
+[40.080965] (-) TimerEvent: {}
+[40.176072] (cpp01_topic) StdoutLine: {'line': b'[ 75%] Built target demo02_talker_custom\n'}
+[40.181696] (-) TimerEvent: {}
+[40.231066] (cpp03_action) StdoutLine: {'line': b'[100%] Built target demo01_action_server\n'}
+[40.248738] (cpp03_action) CommandEnded: {'returncode': 0}
+[40.249902] (cpp03_action) JobProgress: {'identifier': 'cpp03_action', 'progress': 'install'}
+[40.251386] (cpp03_action) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/ROS2/plumbing_ws/build/cpp03_action'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp03_action', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp03_action'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[40.261815] (cpp03_action) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[40.262310] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/lib/cpp03_action/demo01_action_server\n'}
+[40.264534] (cpp03_action) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp03_action/lib/cpp03_action/demo01_action_server" to ""\n'}
+[40.264940] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/lib/cpp03_action/demo02_action_client\n'}
+[40.266940] (cpp03_action) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp03_action/lib/cpp03_action/demo02_action_client" to ""\n'}
+[40.267244] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/ament_index/resource_index/package_run_dependencies/cpp03_action\n'}
+[40.267609] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/ament_index/resource_index/parent_prefix_path/cpp03_action\n'}
+[40.267996] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/environment/ament_prefix_path.sh\n'}
+[40.268446] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/environment/ament_prefix_path.dsv\n'}
+[40.268700] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/environment/path.sh\n'}
+[40.268967] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/environment/path.dsv\n'}
+[40.269859] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/local_setup.bash\n'}
+[40.270044] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/local_setup.sh\n'}
+[40.270321] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/local_setup.zsh\n'}
+[40.270491] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/local_setup.dsv\n'}
+[40.270754] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/package.dsv\n'}
+[40.271126] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/ament_index/resource_index/packages/cpp03_action\n'}
+[40.271238] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/cmake/cpp03_actionConfig.cmake\n'}
+[40.271436] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/cmake/cpp03_actionConfig-version.cmake\n'}
+[40.271683] (cpp03_action) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp03_action/share/cpp03_action/package.xml\n'}
+[40.276686] (cpp03_action) CommandEnded: {'returncode': 0}
+[40.282281] (-) TimerEvent: {}
+[40.302652] (cpp03_action) JobEnded: {'identifier': 'cpp03_action', 'rc': 0}
+[40.383273] (-) TimerEvent: {}
+[40.484076] (-) TimerEvent: {}
+[40.584660] (-) TimerEvent: {}
+[40.685565] (-) TimerEvent: {}
+[40.786160] (-) TimerEvent: {}
+[40.887417] (-) TimerEvent: {}
+[40.988168] (-) TimerEvent: {}
+[41.088945] (-) TimerEvent: {}
+[41.189521] (-) TimerEvent: {}
+[41.290283] (-) TimerEvent: {}
+[41.391662] (-) TimerEvent: {}
+[41.492246] (-) TimerEvent: {}
+[41.592731] (-) TimerEvent: {}
+[41.694108] (-) TimerEvent: {}
+[41.794724] (-) TimerEvent: {}
+[41.895406] (-) TimerEvent: {}
+[41.996033] (-) TimerEvent: {}
+[42.096780] (-) TimerEvent: {}
+[42.197401] (-) TimerEvent: {}
+[42.298224] (-) TimerEvent: {}
+[42.398799] (-) TimerEvent: {}
+[42.499323] (-) TimerEvent: {}
+[42.600670] (-) TimerEvent: {}
+[42.701824] (-) TimerEvent: {}
+[42.802993] (-) TimerEvent: {}
+[42.903833] (-) TimerEvent: {}
+[43.004636] (-) TimerEvent: {}
+[43.105209] (-) TimerEvent: {}
+[43.206322] (-) TimerEvent: {}
+[43.307069] (-) TimerEvent: {}
+[43.408003] (-) TimerEvent: {}
+[43.509185] (-) TimerEvent: {}
+[43.609880] (-) TimerEvent: {}
+[43.710729] (-) TimerEvent: {}
+[43.811866] (-) TimerEvent: {}
+[43.912405] (-) TimerEvent: {}
+[44.013390] (-) TimerEvent: {}
+[44.114175] (-) TimerEvent: {}
+[44.215246] (-) TimerEvent: {}
+[44.316013] (-) TimerEvent: {}
+[44.416854] (-) TimerEvent: {}
+[44.517359] (-) TimerEvent: {}
+[44.618500] (-) TimerEvent: {}
+[44.719637] (-) TimerEvent: {}
+[44.751611] (cpp01_topic) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable demo01_listener_str\x1b[0m\n'}
+[44.819853] (-) TimerEvent: {}
+[44.834156] (cpp01_topic) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo02_listener_custom\x1b[0m\n'}
+[44.920157] (-) TimerEvent: {}
+[45.021293] (-) TimerEvent: {}
+[45.122233] (-) TimerEvent: {}
+[45.223227] (-) TimerEvent: {}
+[45.324319] (-) TimerEvent: {}
+[45.425247] (-) TimerEvent: {}
+[45.471810] (cpp01_topic) StdoutLine: {'line': b'[100%] Built target demo01_listener_str\n'}
+[45.500632] (cpp01_topic) StdoutLine: {'line': b'[100%] Built target demo02_listener_custom\n'}
+[45.517215] (cpp01_topic) CommandEnded: {'returncode': 0}
+[45.518566] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'install'}
+[45.519950] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/ROS2/plumbing_ws/build/cpp01_topic'], 'cwd': '/home/ros2/ROS2/plumbing_ws/build/cpp01_topic', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'ros2'), ('SSH_CLIENT', '192.168.152.1 62685 22'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS2/plumbing_ws/src'), ('TERM_PROGRAM_VERSION', '1.108.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-f364e035-4cf4-460c-9d20-dfef01382cef.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ros2/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ros2/.vscode-server/cli/servers/Stable-94e8ae2b28cb5cc932b86e1070569c4463565c37/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/:/home/ros2/.fishros/bin/'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e9e4e8a1e.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/ros2/ROS2/plumbing_ws/build/cpp01_topic'), ('SSH_CONNECTION', '192.168.152.1 62685 192.168.152.128 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ros2/ROS2/plumbing_ws/install/base_interface_cpp:/opt/ros/humble')]), 'shell': False}
+[45.525387] (-) TimerEvent: {}
+[45.532259] (cpp01_topic) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[45.532623] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/lib/cpp01_topic/demo01_talker_str\n'}
+[45.535684] (cpp01_topic) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp01_topic/lib/cpp01_topic/demo01_talker_str" to ""\n'}
+[45.536086] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/lib/cpp01_topic/demo01_listener_str\n'}
+[45.542067] (cpp01_topic) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp01_topic/lib/cpp01_topic/demo01_listener_str" to ""\n'}
+[45.542506] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/lib/cpp01_topic/demo02_talker_custom\n'}
+[45.544291] (cpp01_topic) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp01_topic/lib/cpp01_topic/demo02_talker_custom" to ""\n'}
+[45.544526] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/lib/cpp01_topic/demo02_listener_custom\n'}
+[45.550161] (cpp01_topic) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS2/plumbing_ws/install/cpp01_topic/lib/cpp01_topic/demo02_listener_custom" to ""\n'}
+[45.550500] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/ament_index/resource_index/package_run_dependencies/cpp01_topic\n'}
+[45.550840] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/ament_index/resource_index/parent_prefix_path/cpp01_topic\n'}
+[45.551242] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.sh\n'}
+[45.551473] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.dsv\n'}
+[45.551702] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/environment/path.sh\n'}
+[45.551945] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/environment/path.dsv\n'}
+[45.552208] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/local_setup.bash\n'}
+[45.553124] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/local_setup.sh\n'}
+[45.553394] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/local_setup.zsh\n'}
+[45.553667] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/local_setup.dsv\n'}
+[45.553940] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/package.dsv\n'}
+[45.554315] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/ament_index/resource_index/packages/cpp01_topic\n'}
+[45.554697] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig.cmake\n'}
+[45.554926] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig-version.cmake\n'}
+[45.555168] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS2/plumbing_ws/install/cpp01_topic/share/cpp01_topic/package.xml\n'}
+[45.560071] (cpp01_topic) CommandEnded: {'returncode': 0}
+[45.577676] (cpp01_topic) JobEnded: {'identifier': 'cpp01_topic', 'rc': 0}
+[45.579177] (-) EventReactorShutdown: {}

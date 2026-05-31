@@ -1,0 +1,15 @@
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/ament_index/resource_index/package_run_dependencies/metapkg
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/ament_index/resource_index/parent_prefix_path/metapkg
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/environment/ament_prefix_path.sh
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/environment/ament_prefix_path.dsv
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/environment/path.sh
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/environment/path.dsv
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/local_setup.bash
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/local_setup.sh
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/local_setup.zsh
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/local_setup.dsv
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/package.dsv
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/ament_index/resource_index/packages/metapkg
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/cmake/metapkgConfig.cmake
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/cmake/metapkgConfig-version.cmake
+/home/ros2/ROS2/plumbing_ws/install/metapkg/share/metapkg/package.xml

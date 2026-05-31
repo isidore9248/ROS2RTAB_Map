@@ -1,0 +1,4 @@
+Invoking command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description
+Invoked command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description
+Invoking command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description
+Invoked command in '/home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/RTABmapsim_ws/build/fishbot_description

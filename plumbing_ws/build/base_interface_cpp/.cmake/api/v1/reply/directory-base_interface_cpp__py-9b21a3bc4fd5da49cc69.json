@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "base_interface_cpp__py",
+		"source" : "/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/base_interface_cpp__py"
+	}
+}

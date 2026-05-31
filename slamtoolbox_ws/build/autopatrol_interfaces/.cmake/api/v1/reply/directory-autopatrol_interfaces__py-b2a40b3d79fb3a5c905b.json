@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "autopatrol_interfaces__py",
+		"source" : "/home/ros2/ROS2/slamtoolbox_ws/build/autopatrol_interfaces/autopatrol_interfaces__py"
+	}
+}

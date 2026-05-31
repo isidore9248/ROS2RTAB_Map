@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-10e2a7fffd5ba1eca601.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rtabmap_slam",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "rtabmap_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rtabmap_node-Release-89a026cb428086e0b971.json",
+					"name" : "rtabmap_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rtabmap_slam_plugins::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rtabmap_slam_plugins-Release-6db6f6be3a81515b9bd3.json",
+					"name" : "rtabmap_slam_plugins",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rtabmap_slam_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rtabmap_slam_uninstall-Release-9bf90c27fe4d4facba8a.json",
+					"name" : "rtabmap_slam_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-8cb9538c443666f6e0cf.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros2/ROS2/RTABmap_ws/build/rtabmap_slam",
+		"source" : "/home/ros2/ROS2/RTABmap_ws/src/rtabmap_ros/rtabmap_slam"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

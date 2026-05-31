@@ -1,0 +1,17 @@
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/lib/rtabmap_viz/rtabmap_viz
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/lib/rtabmap_viz/rgbd_image_viewer
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/ament_index/resource_index/package_run_dependencies/rtabmap_viz
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/ament_index/resource_index/parent_prefix_path/rtabmap_viz
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/environment/ament_prefix_path.sh
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/environment/ament_prefix_path.dsv
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/environment/path.sh
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/environment/path.dsv
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/local_setup.bash
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/local_setup.sh
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/local_setup.zsh
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/local_setup.dsv
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/package.dsv
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/ament_index/resource_index/packages/rtabmap_viz
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/cmake/rtabmap_vizConfig.cmake
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/cmake/rtabmap_vizConfig-version.cmake
+/home/ros2/ROS2/RTABmap_ws/install/rtabmap_viz/share/rtabmap_viz/package.xml

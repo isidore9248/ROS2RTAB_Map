@@ -1,0 +1,6 @@
+Invoking command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/RTABmap_ws/src/rtabmap -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/RTABmap_ws/install/rtabmap
+Invoked command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/RTABmap_ws/src/rtabmap -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/RTABmap_ws/install/rtabmap
+Invoking command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/RTABmap_ws/build/rtabmap
+Invoked command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/RTABmap_ws/build/rtabmap
+Invoking command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/RTABmap_ws/build/rtabmap
+Invoked command in '/home/ros2/ROS2/RTABmap_ws/build/rtabmap' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/RTABmap_ws/build/rtabmap

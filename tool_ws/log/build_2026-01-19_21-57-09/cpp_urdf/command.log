@@ -1,0 +1,6 @@
+Invoking command in '/home/ros2/ROS2/tool_ws/build/cpp_urdf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/tool_ws/src/cpp_urdf -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/tool_ws/install/cpp_urdf
+Invoked command in '/home/ros2/ROS2/tool_ws/build/cpp_urdf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/tool_ws/src/cpp_urdf -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/tool_ws/install/cpp_urdf
+Invoking command in '/home/ros2/ROS2/tool_ws/build/cpp_urdf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/tool_ws/build/cpp_urdf -- -j8 -l8
+Invoked command in '/home/ros2/ROS2/tool_ws/build/cpp_urdf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/tool_ws/build/cpp_urdf -- -j8 -l8
+Invoking command in '/home/ros2/ROS2/tool_ws/build/cpp_urdf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/tool_ws/build/cpp_urdf
+Invoked command in '/home/ros2/ROS2/tool_ws/build/cpp_urdf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/tool_ws/build/cpp_urdf

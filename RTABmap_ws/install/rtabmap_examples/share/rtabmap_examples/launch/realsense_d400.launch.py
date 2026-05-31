@@ -1,0 +1,1 @@
+/home/ros2/ROS2/RTABmap_ws/src/rtabmap_ros/rtabmap_examples/launch/realsense_d400.launch.py

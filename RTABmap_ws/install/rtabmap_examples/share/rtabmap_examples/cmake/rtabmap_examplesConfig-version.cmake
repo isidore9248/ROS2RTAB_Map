@@ -1,0 +1,1 @@
+/home/ros2/ROS2/RTABmap_ws/build/rtabmap_examples/ament_cmake_core/rtabmap_examplesConfig-version.cmake

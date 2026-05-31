@@ -1,0 +1,7 @@
+[01m[K/home/ros2/ROS2Folder/name_ws/src/pkg01_hello_cpp/src/hello.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/ros2/ROS2Folder/name_ws/src/pkg01_hello_cpp/src/hello.cpp:13:3:[m[K [01;31m[Kerror: [m[Kreturn-statement with no value, in function returning ‘[01m[Kint[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   13 |   [01;31m[Kreturn[m[K;
+      |   [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/hello.dir/build.make:76: CMakeFiles/hello.dir/src/hello.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/hello.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

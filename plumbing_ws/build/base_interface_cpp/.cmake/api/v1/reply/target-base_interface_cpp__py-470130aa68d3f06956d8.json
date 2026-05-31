@@ -1,0 +1,79 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/base_interface_cpp__py/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 34,
+				"parent" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "base_interface_cpp::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "base_interface_cpp__py::@6c348c5b713499a8c178",
+	"name" : "base_interface_cpp__py",
+	"paths" : 
+	{
+		"build" : "base_interface_cpp__py",
+		"source" : "/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/base_interface_cpp__py"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/base_interface_cpp__py/CMakeFiles/base_interface_cpp__py",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/base_interface_cpp__py/CMakeFiles/base_interface_cpp__py.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/ros2/ROS2/plumbing_ws/build/base_interface_cpp/rosidl_generator_py/base_interface_cpp/_base_interface_cpp_s.ep.rosidl_typesupport_fastrtps_c.c.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

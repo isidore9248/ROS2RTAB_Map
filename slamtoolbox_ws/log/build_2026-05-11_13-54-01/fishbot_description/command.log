@@ -1,0 +1,6 @@
+Invoking command in '/home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/slamtoolbox_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/slamtoolbox_ws/install/fishbot_description
+Invoked command in '/home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS2/slamtoolbox_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS2/slamtoolbox_ws/install/fishbot_description
+Invoking command in '/home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description
+Invoked command in '/home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description
+Invoking command in '/home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description
+Invoked command in '/home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS2/slamtoolbox_ws/build/fishbot_description

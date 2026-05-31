@@ -1,0 +1,4 @@
+source;share/metapkg/local_setup.bash
+source;share/metapkg/local_setup.dsv
+source;share/metapkg/local_setup.sh
+source;share/metapkg/local_setup.zsh

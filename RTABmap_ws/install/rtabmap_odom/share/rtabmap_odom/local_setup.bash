@@ -1,0 +1,1 @@
+/home/ros2/ROS2/RTABmap_ws/build/rtabmap_odom/ament_cmake_environment_hooks/local_setup.bash

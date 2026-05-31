@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target hello[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/hello.dir/src/hello.cpp.o[0m
+[100%] [32m[1mLinking CXX executable hello[0m
+[100%] Built target hello
+-- Install configuration: ""
+-- Installing: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/lib/pkg01_hello_cpp/hello
+-- Set runtime path of "/home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/lib/pkg01_hello_cpp/hello" to ""
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/ament_index/resource_index/package_run_dependencies/pkg01_hello_cpp
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/ament_index/resource_index/parent_prefix_path/pkg01_hello_cpp
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/environment/ament_prefix_path.sh
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/environment/path.sh
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/environment/path.dsv
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/local_setup.bash
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/local_setup.sh
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/local_setup.zsh
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/local_setup.dsv
+-- Installing: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/package.dsv
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/ament_index/resource_index/packages/pkg01_hello_cpp
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/cmake/pkg01_hello_cppConfig.cmake
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/cmake/pkg01_hello_cppConfig-version.cmake
+-- Up-to-date: /home/ros2/ROS2Folder/name_ws/install/pkg01_hello_cpp/share/pkg01_hello_cpp/package.xml

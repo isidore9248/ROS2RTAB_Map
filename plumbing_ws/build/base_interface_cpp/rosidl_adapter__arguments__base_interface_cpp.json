@@ -1,0 +1,8 @@
+{
+  "package_name": "base_interface_cpp",
+  "non_idl_tuples": [
+    "/home/ros2/ROS2/plumbing_ws/src/base_interface_cpp:msg/CustomMsg.msg",
+    "/home/ros2/ROS2/plumbing_ws/src/base_interface_cpp:srv/CustomSrv.srv",
+    "/home/ros2/ROS2/plumbing_ws/src/base_interface_cpp:action/CustomAct.action"
+  ]
+}
